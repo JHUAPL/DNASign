@@ -1,0 +1,35 @@
+services:
+  repository-backend:
+    build:
+      context: .
+      dockerfile: src/repository/Dockerfile
+    image: dnasign-repository
+    ports:
+      - "8001:8000"
+    volumes:
+      - ./data/uploads:/app/data/uploads
+    environment:
+      - SEQUENCER_URL=http://sequencer:8080
+      - DATA_DIR=/app/data
+      - KEY_MANAGER=json_manager
+      - KEYS_JSON_PATH=/app/data/uploads/keys.json
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  sequencer:
+    build:
+      context: .
+      dockerfile: src/sequencer/Dockerfile
+    image: dnasign-sequencer
+    ports:
+      - "8080:8080"            # sequencer API
+    environment:
+      - REPOSITORY_URL=http://repository-backend:8000
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

@@ -1,0 +1,34 @@
+services:
+  repository-backend:
+    build:
+      context: .
+      dockerfile: src/repository/Dockerfile
+    ports:
+      - "8001:8000"            # debug/direct on host:8001 only
+#    expose:
+#      - "8000"            # expose repo for register/upload & direct download
+    volumes:
+      - ./data/uploads:/app/data/uploads
+
+  # mitm-to-repo
+  repository:
+    image: mitmproxy/mitmproxy:latest
+#    expose:
+#      - "8000"
+    ports:
+      - "8000:8000"            # sequencer POSTs to localhost:8081/upload
+    volumes:
+      - ./src/mitm:/home/mitmproxy/scripts
+    command: >
+      mitmdump
+        --mode reverse:http://repository-backend:8000
+        --listen-port 8000
+        -s /home/mitmproxy/scripts/modify_upload.py
+    depends_on:
+      - repository-backend
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

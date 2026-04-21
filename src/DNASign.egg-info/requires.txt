@@ -1,0 +1,16 @@
+fastapi
+pydantic
+pydantic-settings
+PyNaCl
+requests
+starlette
+mitmproxy
+pytest
+setuptools
+biopython
+blake3
+opentelemetry-api
+opentelemetry-sdk
+uvicorn
+fastapi
+python-multipart

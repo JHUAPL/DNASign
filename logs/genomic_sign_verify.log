@@ -1,0 +1,908 @@
+2025-08-20 13:48:58,344 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2425s peak_mem=4.9989MB
+2025-08-20 13:48:59,682 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna.fancy.inline.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1464s peak_mem=3.0096MB
+2025-08-20 13:49:12,038 [INFO] [SIMPLE SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=8.7034s peak_mem=380.7803MB
+2025-08-20 13:49:22,456 [INFO] [SIMPLE_VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna.simple.inline.sig size=115.5526MB groups=7 ok=7 fail=0 time=6.9439s peak_mem=134.1023MB
+2025-08-20 13:49:22,484 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0033s peak_mem=2.0111MB
+2025-08-20 13:49:22,488 [INFO] [HYPER VERIFY] file=SRA_mini.fastq.fancy.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0030s peak_mem=1.0091MB
+2025-08-20 13:49:22,492 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0025s peak_mem=0.0383MB
+2025-08-20 13:49:22,496 [INFO] [SIMPLE_VERIFY] file=SRA_mini.fastq.simple.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0032s peak_mem=0.0255MB
+2025-08-20 14:24:43,745 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0036s peak_mem=2.0136MB
+2025-08-20 14:24:43,750 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_produced.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0031s peak_mem=1.0096MB
+2025-08-20 14:24:47,518 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2567s peak_mem=4.9976MB
+2025-08-20 14:24:48,844 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_produced.inline.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1466s peak_mem=3.0092MB
+2025-08-20 14:24:48,849 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0031s peak_mem=2.0108MB
+2025-08-20 14:24:48,853 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk65536.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0029s peak_mem=1.0090MB
+2025-08-20 14:24:48,857 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0031s peak_mem=2.0107MB
+2025-08-20 14:24:48,861 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk2097152.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0029s peak_mem=1.0088MB
+2025-08-20 14:24:48,866 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0031s peak_mem=2.0105MB
+2025-08-20 14:24:48,869 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk8388608.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0029s peak_mem=1.0087MB
+2025-08-20 14:24:52,648 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2853s peak_mem=2.1957MB
+2025-08-20 14:24:53,946 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk65536.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1471s peak_mem=1.1335MB
+2025-08-20 14:24:57,662 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2303s peak_mem=7.1865MB
+2025-08-20 14:24:59,026 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk2097152.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1264s peak_mem=5.0084MB
+2025-08-20 14:25:02,907 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2548s peak_mem=25.1124MB
+2025-08-20 14:25:04,290 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk8388608.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1260s peak_mem=17.0084MB
+2025-08-20 14:25:04,295 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0036s peak_mem=2.0102MB
+2025-08-20 14:25:04,300 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g1.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0031s peak_mem=1.0084MB
+2025-08-20 14:25:04,303 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0016s peak_mem=2.0102MB
+2025-08-20 14:25:04,305 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g5.sig size=0.0051MB groups=25 ok=0 fail=25 time=0.0013s peak_mem=1.0092MB
+2025-08-20 14:25:04,356 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0015s peak_mem=2.0101MB
+2025-08-20 14:25:04,358 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g25.sig size=0.0047MB groups=25 ok=0 fail=25 time=0.0009s peak_mem=1.0091MB
+2025-08-20 14:25:08,130 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2510s peak_mem=4.9967MB
+2025-08-20 14:25:09,573 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g1.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1286s peak_mem=3.0084MB
+2025-08-20 14:25:13,434 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2620s peak_mem=4.9967MB
+2025-08-20 14:25:14,831 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g2.sig size=114.1257MB groups=7 ok=1 fail=6 time=0.1272s peak_mem=3.0084MB
+2025-08-20 14:25:18,571 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2817s peak_mem=4.9967MB
+2025-08-20 14:25:20,274 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g7.sig size=114.1254MB groups=7 ok=0 fail=7 time=0.1380s peak_mem=3.0082MB
+2025-08-20 14:25:20,281 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0013s peak_mem=2.0101MB
+2025-08-20 14:25:20,283 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_single_signature.sig size=0.0047MB groups=1 ok=1 fail=0 time=0.0008s peak_mem=1.0083MB
+2025-08-20 14:25:24,205 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.3230s peak_mem=4.9967MB
+2025-08-20 14:25:25,708 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_single_signature.sig size=114.1254MB groups=1 ok=1 fail=0 time=0.1333s peak_mem=3.0083MB
+2025-08-20 14:25:29,527 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2837s peak_mem=4.9967MB
+2025-08-20 14:25:31,043 [INFO] [HYPER VERIFY] file=tampered_fasta.inline.sig size=114.1260MB groups=7 ok=6 fail=1 time=0.1512s peak_mem=3.0084MB
+2025-08-20 14:25:31,049 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0035s peak_mem=2.0103MB
+2025-08-20 14:25:31,054 [INFO] [HYPER VERIFY] file=tampered_fastq.inline.sig size=0.0070MB groups=25 ok=24 fail=1 time=0.0044s peak_mem=1.0091MB
+2025-08-20 14:45:44,339 [INFO] HTTP Request: POST http://testserver/register "HTTP/1.1 200 OK"
+2025-08-20 14:45:44,344 [INFO] HTTP Request: POST http://testserver/register "HTTP/1.1 200 OK"
+2025-08-20 14:45:44,351 [INFO] HTTP Request: POST http://testserver/upload "HTTP/1.1 200 OK"
+2025-08-20 14:45:44,362 [INFO] [SIMPLE_VERIFY] file=SRA_mini2.fastq.inline.sig size=0.0070MB groups=25 ok=0 fail=25 time=0.0039s peak_mem=0.0284MB
+2025-08-20 14:45:44,364 [INFO] HTTP Request: POST http://testserver/verify "HTTP/1.1 200 OK"
+2025-08-20 14:45:44,372 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0038s peak_mem=0.0390MB
+2025-08-20 14:45:44,378 [INFO] HTTP Request: POST http://testserver/upload "HTTP/1.1 200 OK"
+2025-08-20 14:45:44,383 [INFO] [SIMPLE_VERIFY] file=SRA_mini.fastq.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0031s peak_mem=0.0262MB
+2025-08-20 14:45:44,389 [INFO] HTTP Request: GET http://testserver/download?user_id=794a1d3a-8b52-4ac1-ad56-e674045d2aab&sequence_file_name=SRA_mini.fastq.sig "HTTP/1.1 200 OK"
+2025-08-20 14:45:44,396 [INFO] [SIMPLE_VERIFY] file=SRA_mini2.fastq.inline.sig size=0.0070MB groups=25 ok=0 fail=25 time=0.0038s peak_mem=0.0266MB
+2025-08-20 14:45:44,398 [INFO] HTTP Request: GET http://testserver/download?user_id=794a1d3a-8b52-4ac1-ad56-e674045d2aab&sequence_file_name=SRA_mini2.fastq.inline.sig "HTTP/1.1 422 Unprocessable Entity"
+2025-08-20 14:45:44,404 [INFO] HTTP Request: POST http://testserver/verify "HTTP/1.1 400 Bad Request"
+2025-08-20 14:45:52,627 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0032s peak_mem=2.0108MB
+2025-08-20 14:45:52,631 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_produced.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0029s peak_mem=1.0090MB
+2025-08-20 14:45:56,364 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2499s peak_mem=4.9975MB
+2025-08-20 14:45:57,638 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_produced.inline.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1458s peak_mem=3.0088MB
+2025-08-20 14:45:57,643 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0031s peak_mem=2.0107MB
+2025-08-20 14:45:57,647 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk65536.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0030s peak_mem=1.0087MB
+2025-08-20 14:45:57,652 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0031s peak_mem=2.0105MB
+2025-08-20 14:45:57,657 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk2097152.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0031s peak_mem=1.0085MB
+2025-08-20 14:45:57,662 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0032s peak_mem=2.0102MB
+2025-08-20 14:45:57,666 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk8388608.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0030s peak_mem=1.0084MB
+2025-08-20 14:46:01,873 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.3850s peak_mem=2.1955MB
+2025-08-20 14:46:03,251 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk65536.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1638s peak_mem=1.1334MB
+2025-08-20 14:46:07,146 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.3643s peak_mem=7.1865MB
+2025-08-20 14:46:08,453 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk2097152.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1221s peak_mem=5.0084MB
+2025-08-20 14:46:12,254 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2419s peak_mem=25.1126MB
+2025-08-20 14:46:13,499 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk8388608.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1116s peak_mem=17.0084MB
+2025-08-20 14:46:13,505 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0032s peak_mem=2.0104MB
+2025-08-20 14:46:13,509 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g1.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0030s peak_mem=1.0084MB
+2025-08-20 14:46:13,512 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0017s peak_mem=2.0102MB
+2025-08-20 14:46:13,514 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g5.sig size=0.0051MB groups=25 ok=0 fail=25 time=0.0012s peak_mem=1.0092MB
+2025-08-20 14:46:13,571 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0014s peak_mem=2.0101MB
+2025-08-20 14:46:13,573 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g25.sig size=0.0047MB groups=25 ok=0 fail=25 time=0.0009s peak_mem=1.0091MB
+2025-08-20 14:46:17,260 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2463s peak_mem=4.9967MB
+2025-08-20 14:46:18,526 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g1.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1352s peak_mem=3.0084MB
+2025-08-20 14:46:22,250 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2355s peak_mem=4.9967MB
+2025-08-20 14:46:23,503 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g2.sig size=114.1257MB groups=7 ok=1 fail=6 time=0.1254s peak_mem=3.0084MB
+2025-08-20 14:46:27,219 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2628s peak_mem=4.9967MB
+2025-08-20 14:46:28,497 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g7.sig size=114.1254MB groups=7 ok=0 fail=7 time=0.1420s peak_mem=3.0082MB
+2025-08-20 14:46:28,505 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0013s peak_mem=2.0101MB
+2025-08-20 14:46:28,507 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_single_signature.sig size=0.0047MB groups=1 ok=1 fail=0 time=0.0008s peak_mem=1.0083MB
+2025-08-20 14:46:32,200 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2490s peak_mem=4.9967MB
+2025-08-20 14:46:33,488 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_single_signature.sig size=114.1254MB groups=1 ok=1 fail=0 time=0.1417s peak_mem=3.0083MB
+2025-08-20 14:46:37,299 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2674s peak_mem=4.9967MB
+2025-08-20 14:46:38,592 [INFO] [HYPER VERIFY] file=tampered_fasta.inline.sig size=114.1260MB groups=7 ok=6 fail=1 time=0.1436s peak_mem=3.0084MB
+2025-08-20 14:46:38,598 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0033s peak_mem=2.0103MB
+2025-08-20 14:46:38,602 [INFO] [HYPER VERIFY] file=tampered_fastq.inline.sig size=0.0070MB groups=25 ok=24 fail=1 time=0.0029s peak_mem=1.0091MB
+2025-08-20 14:46:55,599 [INFO] [SIMPLE SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=9.0340s peak_mem=380.7795MB
+2025-08-20 14:47:06,112 [INFO] [SIMPLE_VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_produced.inline.sig size=115.5526MB groups=7 ok=7 fail=0 time=7.0520s peak_mem=134.1016MB
+2025-08-20 14:47:06,117 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0025s peak_mem=0.0377MB
+2025-08-20 14:47:06,121 [INFO] [SIMPLE_VERIFY] file=SRA_mini.fastq_produced.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0031s peak_mem=0.0251MB
+2025-08-20 14:47:18,682 [INFO] [SIMPLE SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=8.9587s peak_mem=380.7795MB
+2025-08-20 14:47:30,232 [INFO] [SIMPLE_VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_produced.inline.sig size=115.5526MB groups=7 ok=7 fail=0 time=6.9486s peak_mem=134.1016MB
+2025-08-20 14:47:30,235 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0027s peak_mem=0.0377MB
+2025-08-20 14:47:30,241 [INFO] [SIMPLE_VERIFY] file=SRA_mini.fastq_produced.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0031s peak_mem=0.0251MB
+2025-08-20 14:50:59,496 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.3138s peak_mem=4.9989MB
+2025-08-20 14:51:00,874 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna.hyper.inline.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1293s peak_mem=3.0096MB
+2025-08-20 14:51:13,694 [INFO] [SIMPLE SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=9.1481s peak_mem=380.7803MB
+2025-08-20 14:51:23,984 [INFO] [SIMPLE_VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna.simple.inline.sig size=115.5526MB groups=7 ok=7 fail=0 time=6.8425s peak_mem=134.1023MB
+2025-08-20 14:51:24,012 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0034s peak_mem=2.0109MB
+2025-08-20 14:51:24,016 [INFO] [HYPER VERIFY] file=SRA_mini.fastq.hyper.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0031s peak_mem=1.0091MB
+2025-08-20 14:51:24,020 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0024s peak_mem=0.0382MB
+2025-08-20 14:51:24,024 [INFO] [SIMPLE_VERIFY] file=SRA_mini.fastq.simple.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0031s peak_mem=0.0255MB
+2025-08-20 14:52:37,199 [INFO] [SIMPLE SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=8.8056s peak_mem=380.7806MB
+2025-08-20 14:52:47,530 [INFO] [SIMPLE_VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_produced.inline.sig size=115.5526MB groups=7 ok=7 fail=0 time=6.8230s peak_mem=134.1024MB
+2025-08-20 14:52:47,535 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0025s peak_mem=0.0386MB
+2025-08-20 14:52:47,539 [INFO] [SIMPLE_VERIFY] file=SRA_mini.fastq_produced.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0033s peak_mem=0.0258MB
+2025-08-20 14:52:59,528 [INFO] [SIMPLE SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=8.4962s peak_mem=380.7802MB
+2025-08-20 14:53:11,145 [INFO] [SIMPLE_VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_produced.inline.sig size=115.5526MB groups=7 ok=7 fail=0 time=6.9323s peak_mem=134.1021MB
+2025-08-20 14:53:11,148 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0026s peak_mem=0.0382MB
+2025-08-20 14:53:11,155 [INFO] [SIMPLE_VERIFY] file=SRA_mini.fastq_produced.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0036s peak_mem=0.0255MB
+2025-08-20 14:53:41,742 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0036s peak_mem=2.0137MB
+2025-08-20 14:53:41,746 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_produced.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0031s peak_mem=1.0096MB
+2025-08-20 14:53:45,462 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2427s peak_mem=4.9976MB
+2025-08-20 14:53:46,757 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_produced.inline.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1336s peak_mem=3.0092MB
+2025-08-20 14:53:46,764 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0032s peak_mem=2.0108MB
+2025-08-20 14:53:46,767 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk65536.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0030s peak_mem=1.0090MB
+2025-08-20 14:53:46,772 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0031s peak_mem=2.0107MB
+2025-08-20 14:53:46,776 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk2097152.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0029s peak_mem=1.0088MB
+2025-08-20 14:53:46,781 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0030s peak_mem=2.0105MB
+2025-08-20 14:53:46,784 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk8388608.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0028s peak_mem=1.0087MB
+2025-08-20 14:53:50,592 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2667s peak_mem=2.1957MB
+2025-08-20 14:53:51,824 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk65536.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1440s peak_mem=1.1335MB
+2025-08-20 14:53:55,502 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2262s peak_mem=7.1865MB
+2025-08-20 14:53:56,763 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk2097152.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1249s peak_mem=5.0084MB
+2025-08-20 14:54:00,451 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2479s peak_mem=25.1124MB
+2025-08-20 14:54:01,826 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk8388608.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1105s peak_mem=17.0084MB
+2025-08-20 14:54:01,832 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0031s peak_mem=2.0102MB
+2025-08-20 14:54:01,835 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g1.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0029s peak_mem=1.0084MB
+2025-08-20 14:54:01,839 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0016s peak_mem=2.0102MB
+2025-08-20 14:54:01,841 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g5.sig size=0.0051MB groups=25 ok=0 fail=25 time=0.0015s peak_mem=1.0092MB
+2025-08-20 14:54:01,889 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0014s peak_mem=2.0101MB
+2025-08-20 14:54:01,891 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g25.sig size=0.0047MB groups=25 ok=0 fail=25 time=0.0011s peak_mem=1.0091MB
+2025-08-20 14:54:05,590 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2371s peak_mem=4.9967MB
+2025-08-20 14:54:06,890 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g1.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1285s peak_mem=3.0084MB
+2025-08-20 14:54:11,063 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2398s peak_mem=4.9967MB
+2025-08-20 14:54:12,410 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g2.sig size=114.1257MB groups=7 ok=1 fail=6 time=0.1367s peak_mem=3.0084MB
+2025-08-20 14:54:16,150 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2363s peak_mem=4.9967MB
+2025-08-20 14:54:17,430 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g7.sig size=114.1254MB groups=7 ok=0 fail=7 time=0.1250s peak_mem=3.0082MB
+2025-08-20 14:54:17,438 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0013s peak_mem=2.0101MB
+2025-08-20 14:54:17,439 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_single_signature.sig size=0.0047MB groups=1 ok=1 fail=0 time=0.0009s peak_mem=1.0083MB
+2025-08-20 14:54:21,149 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2524s peak_mem=4.9967MB
+2025-08-20 14:54:22,514 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_single_signature.sig size=114.1254MB groups=1 ok=1 fail=0 time=0.1483s peak_mem=3.0083MB
+2025-08-20 14:54:26,301 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2374s peak_mem=4.9967MB
+2025-08-20 14:54:27,530 [INFO] [HYPER VERIFY] file=tampered_fasta.inline.sig size=114.1260MB groups=7 ok=6 fail=1 time=0.1147s peak_mem=3.0084MB
+2025-08-20 14:54:27,535 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0030s peak_mem=2.0103MB
+2025-08-20 14:54:27,539 [INFO] [HYPER VERIFY] file=tampered_fastq.inline.sig size=0.0070MB groups=25 ok=24 fail=1 time=0.0029s peak_mem=1.0091MB
+2025-08-20 15:02:03,091 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0035s peak_mem=2.0136MB
+2025-08-20 15:02:03,095 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_produced.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0029s peak_mem=1.0097MB
+2025-08-20 15:02:06,774 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2436s peak_mem=4.9976MB
+2025-08-20 15:02:08,101 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_produced.inline.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1387s peak_mem=3.0092MB
+2025-08-20 15:02:08,107 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0032s peak_mem=2.0108MB
+2025-08-20 15:02:08,111 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk65536.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0030s peak_mem=1.0090MB
+2025-08-20 15:02:08,116 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0032s peak_mem=2.0107MB
+2025-08-20 15:02:08,120 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk2097152.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0030s peak_mem=1.0088MB
+2025-08-20 15:02:08,125 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0030s peak_mem=2.0105MB
+2025-08-20 15:02:08,129 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk8388608.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0029s peak_mem=1.0087MB
+2025-08-20 15:02:11,890 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2909s peak_mem=2.1957MB
+2025-08-20 15:02:13,160 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk65536.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1475s peak_mem=1.1335MB
+2025-08-20 15:02:16,850 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2309s peak_mem=7.1865MB
+2025-08-20 15:02:18,186 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk2097152.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1187s peak_mem=5.0084MB
+2025-08-20 15:02:21,875 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2287s peak_mem=25.1124MB
+2025-08-20 15:02:23,253 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk8388608.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1182s peak_mem=17.0084MB
+2025-08-20 15:02:23,258 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0031s peak_mem=2.0102MB
+2025-08-20 15:02:23,262 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g1.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0029s peak_mem=1.0084MB
+2025-08-20 15:02:23,266 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0016s peak_mem=2.0102MB
+2025-08-20 15:02:23,268 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g5.sig size=0.0051MB groups=25 ok=0 fail=25 time=0.0013s peak_mem=1.0092MB
+2025-08-20 15:02:23,316 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0014s peak_mem=2.0101MB
+2025-08-20 15:02:23,318 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g25.sig size=0.0047MB groups=25 ok=0 fail=25 time=0.0010s peak_mem=1.0091MB
+2025-08-20 15:02:26,983 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2374s peak_mem=4.9967MB
+2025-08-20 15:02:28,324 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g1.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1127s peak_mem=3.0084MB
+2025-08-20 15:02:31,979 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2403s peak_mem=4.9967MB
+2025-08-20 15:02:33,412 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g2.sig size=114.1257MB groups=7 ok=1 fail=6 time=0.1249s peak_mem=3.0084MB
+2025-08-20 15:02:37,076 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2446s peak_mem=4.9967MB
+2025-08-20 15:02:38,506 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g7.sig size=114.1254MB groups=7 ok=0 fail=7 time=0.1188s peak_mem=3.0082MB
+2025-08-20 15:02:38,514 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0014s peak_mem=2.0101MB
+2025-08-20 15:02:38,515 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_single_signature.sig size=0.0047MB groups=1 ok=1 fail=0 time=0.0008s peak_mem=1.0083MB
+2025-08-20 15:02:42,182 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2328s peak_mem=4.9967MB
+2025-08-20 15:02:43,544 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_single_signature.sig size=114.1254MB groups=1 ok=1 fail=0 time=0.1202s peak_mem=3.0083MB
+2025-08-20 15:02:47,222 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2563s peak_mem=4.9967MB
+2025-08-20 15:02:48,573 [INFO] [HYPER VERIFY] file=tampered_fasta.inline.sig size=114.1260MB groups=7 ok=6 fail=1 time=0.1112s peak_mem=3.0084MB
+2025-08-20 15:02:48,579 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0031s peak_mem=2.0103MB
+2025-08-20 15:02:48,583 [INFO] [HYPER VERIFY] file=tampered_fastq.inline.sig size=0.0070MB groups=25 ok=24 fail=1 time=0.0030s peak_mem=1.0091MB
+2025-08-20 15:04:00,063 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0038s peak_mem=2.0136MB
+2025-08-20 15:04:00,067 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_produced.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0033s peak_mem=1.0097MB
+2025-08-20 15:04:03,911 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2518s peak_mem=4.9976MB
+2025-08-20 15:04:05,363 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_produced.inline.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1410s peak_mem=3.0092MB
+2025-08-20 15:04:05,369 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0043s peak_mem=2.0108MB
+2025-08-20 15:04:05,375 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk65536.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0029s peak_mem=1.0090MB
+2025-08-20 15:04:05,380 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0036s peak_mem=2.0107MB
+2025-08-20 15:04:05,385 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk2097152.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0032s peak_mem=1.0088MB
+2025-08-20 15:04:05,391 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0033s peak_mem=2.0105MB
+2025-08-20 15:04:05,394 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk8388608.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0030s peak_mem=1.0087MB
+2025-08-20 15:04:09,242 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2594s peak_mem=2.1957MB
+2025-08-20 15:04:10,607 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk65536.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1415s peak_mem=1.1335MB
+2025-08-20 15:04:14,355 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2231s peak_mem=7.1865MB
+2025-08-20 15:04:15,794 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk2097152.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1209s peak_mem=5.0084MB
+2025-08-20 15:04:19,562 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2407s peak_mem=25.1124MB
+2025-08-20 15:04:21,038 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk8388608.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1179s peak_mem=17.0084MB
+2025-08-20 15:04:21,044 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0032s peak_mem=2.0102MB
+2025-08-20 15:04:21,048 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g1.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0030s peak_mem=1.0084MB
+2025-08-20 15:04:21,051 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0017s peak_mem=2.0102MB
+2025-08-20 15:04:21,053 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g5.sig size=0.0051MB groups=25 ok=0 fail=25 time=0.0013s peak_mem=1.0092MB
+2025-08-20 15:04:21,103 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0015s peak_mem=2.0101MB
+2025-08-20 15:04:21,104 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g25.sig size=0.0047MB groups=25 ok=0 fail=25 time=0.0010s peak_mem=1.0091MB
+2025-08-20 15:04:24,901 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2406s peak_mem=4.9967MB
+2025-08-20 15:04:26,396 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g1.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1356s peak_mem=3.0084MB
+2025-08-20 15:04:30,170 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2418s peak_mem=4.9967MB
+2025-08-20 15:04:31,665 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g2.sig size=114.1257MB groups=7 ok=1 fail=6 time=0.1097s peak_mem=3.0084MB
+2025-08-20 15:04:35,442 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2314s peak_mem=4.9967MB
+2025-08-20 15:04:36,883 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g7.sig size=114.1254MB groups=7 ok=0 fail=7 time=0.1105s peak_mem=3.0082MB
+2025-08-20 15:04:36,891 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0013s peak_mem=2.0101MB
+2025-08-20 15:04:36,893 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_single_signature.sig size=0.0047MB groups=1 ok=1 fail=0 time=0.0008s peak_mem=1.0083MB
+2025-08-20 15:04:40,658 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2380s peak_mem=4.9967MB
+2025-08-20 15:04:42,110 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_single_signature.sig size=114.1254MB groups=1 ok=1 fail=0 time=0.1068s peak_mem=3.0083MB
+2025-08-20 15:04:45,764 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2362s peak_mem=4.9967MB
+2025-08-20 15:04:47,237 [INFO] [HYPER VERIFY] file=tampered_fasta.inline.sig size=114.1260MB groups=7 ok=6 fail=1 time=0.1139s peak_mem=3.0084MB
+2025-08-20 15:04:47,242 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0030s peak_mem=2.0103MB
+2025-08-20 15:04:47,246 [INFO] [HYPER VERIFY] file=tampered_fastq.inline.sig size=0.0070MB groups=25 ok=24 fail=1 time=0.0029s peak_mem=1.0091MB
+2025-08-20 15:08:12,936 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0037s peak_mem=2.0137MB
+2025-08-20 15:08:12,940 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_produced.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0037s peak_mem=1.0096MB
+2025-08-20 15:08:16,652 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2490s peak_mem=4.9976MB
+2025-08-20 15:08:17,987 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_produced.inline.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1504s peak_mem=3.0092MB
+2025-08-20 15:08:17,992 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0032s peak_mem=2.0108MB
+2025-08-20 15:08:17,996 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk65536.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0029s peak_mem=1.0090MB
+2025-08-20 15:08:18,001 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0032s peak_mem=2.0107MB
+2025-08-20 15:08:18,005 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk2097152.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0031s peak_mem=1.0088MB
+2025-08-20 15:08:18,010 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0031s peak_mem=2.0105MB
+2025-08-20 15:08:18,014 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk8388608.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0030s peak_mem=1.0087MB
+2025-08-20 15:08:21,825 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2958s peak_mem=2.1957MB
+2025-08-20 15:08:23,095 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk65536.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1434s peak_mem=1.1335MB
+2025-08-20 15:08:26,735 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2256s peak_mem=7.1865MB
+2025-08-20 15:08:28,084 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk2097152.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1284s peak_mem=5.0084MB
+2025-08-20 15:08:31,826 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2343s peak_mem=25.1124MB
+2025-08-20 15:08:33,159 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk8388608.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1162s peak_mem=17.0084MB
+2025-08-20 15:08:33,164 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0031s peak_mem=2.0102MB
+2025-08-20 15:08:33,168 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g1.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0030s peak_mem=1.0084MB
+2025-08-20 15:08:33,172 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0016s peak_mem=2.0102MB
+2025-08-20 15:08:33,174 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g5.sig size=0.0051MB groups=25 ok=0 fail=25 time=0.0012s peak_mem=1.0092MB
+2025-08-20 15:08:33,222 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0013s peak_mem=2.0101MB
+2025-08-20 15:08:33,224 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g25.sig size=0.0047MB groups=25 ok=0 fail=25 time=0.0009s peak_mem=1.0091MB
+2025-08-20 15:08:36,884 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2376s peak_mem=4.9967MB
+2025-08-20 15:08:38,233 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g1.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1310s peak_mem=3.0084MB
+2025-08-20 15:08:41,894 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2368s peak_mem=4.9967MB
+2025-08-20 15:08:43,245 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g2.sig size=114.1257MB groups=7 ok=1 fail=6 time=0.1171s peak_mem=3.0084MB
+2025-08-20 15:08:46,959 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2415s peak_mem=4.9967MB
+2025-08-20 15:08:48,306 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g7.sig size=114.1254MB groups=7 ok=0 fail=7 time=0.1119s peak_mem=3.0082MB
+2025-08-20 15:08:48,314 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0013s peak_mem=2.0101MB
+2025-08-20 15:08:48,315 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_single_signature.sig size=0.0047MB groups=1 ok=1 fail=0 time=0.0008s peak_mem=1.0083MB
+2025-08-20 15:08:51,969 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2411s peak_mem=4.9967MB
+2025-08-20 15:08:53,316 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_single_signature.sig size=114.1254MB groups=1 ok=1 fail=0 time=0.1222s peak_mem=3.0083MB
+2025-08-20 15:08:56,957 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2393s peak_mem=4.9967MB
+2025-08-20 15:08:58,303 [INFO] [HYPER VERIFY] file=tampered_fasta.inline.sig size=114.1260MB groups=7 ok=6 fail=1 time=0.1119s peak_mem=3.0084MB
+2025-08-20 15:08:58,308 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0031s peak_mem=2.0103MB
+2025-08-20 15:08:58,312 [INFO] [HYPER VERIFY] file=tampered_fastq.inline.sig size=0.0070MB groups=25 ok=24 fail=1 time=0.0029s peak_mem=1.0091MB
+2025-08-20 15:18:42,144 [INFO] HTTP Request: POST http://testserver/register "HTTP/1.1 200 OK"
+2025-08-20 15:18:42,148 [INFO] HTTP Request: POST http://testserver/register "HTTP/1.1 200 OK"
+2025-08-20 15:18:42,153 [INFO] HTTP Request: POST http://testserver/upload "HTTP/1.1 200 OK"
+2025-08-20 15:18:42,162 [INFO] [SIMPLE_VERIFY] file=SRA_mini2.fastq.inline.sig size=0.0070MB groups=25 ok=0 fail=25 time=0.0044s peak_mem=0.0283MB
+2025-08-20 15:18:42,164 [INFO] HTTP Request: POST http://testserver/verify "HTTP/1.1 200 OK"
+2025-08-20 15:18:42,169 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0025s peak_mem=0.0390MB
+2025-08-20 15:18:42,173 [INFO] HTTP Request: POST http://testserver/upload "HTTP/1.1 200 OK"
+2025-08-20 15:18:42,179 [INFO] [SIMPLE_VERIFY] file=SRA_mini.fastq.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0032s peak_mem=0.0262MB
+2025-08-20 15:18:42,185 [INFO] HTTP Request: GET http://testserver/download?user_id=d983b860-1743-4acd-86d2-a68a90172920&sequence_file_name=SRA_mini.fastq.sig "HTTP/1.1 200 OK"
+2025-08-20 15:18:42,192 [INFO] [SIMPLE_VERIFY] file=SRA_mini2.fastq.inline.sig size=0.0070MB groups=25 ok=0 fail=25 time=0.0047s peak_mem=0.0266MB
+2025-08-20 15:18:42,194 [INFO] HTTP Request: GET http://testserver/download?user_id=d983b860-1743-4acd-86d2-a68a90172920&sequence_file_name=SRA_mini2.fastq.inline.sig "HTTP/1.1 422 Unprocessable Entity"
+2025-08-20 15:18:42,199 [INFO] HTTP Request: POST http://testserver/verify "HTTP/1.1 400 Bad Request"
+2025-08-20 15:18:49,387 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0032s peak_mem=2.0110MB
+2025-08-20 15:18:49,390 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_produced.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0030s peak_mem=1.0090MB
+2025-08-20 15:18:53,063 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2508s peak_mem=4.9975MB
+2025-08-20 15:18:54,403 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_produced.inline.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1543s peak_mem=3.0088MB
+2025-08-20 15:18:54,409 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0031s peak_mem=2.0107MB
+2025-08-20 15:18:54,412 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk65536.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0029s peak_mem=1.0087MB
+2025-08-20 15:18:54,417 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0030s peak_mem=2.0105MB
+2025-08-20 15:18:54,421 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk2097152.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0029s peak_mem=1.0085MB
+2025-08-20 15:18:54,425 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0030s peak_mem=2.0102MB
+2025-08-20 15:18:54,429 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk8388608.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0029s peak_mem=1.0084MB
+2025-08-20 15:18:58,144 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2740s peak_mem=2.1955MB
+2025-08-20 15:18:59,528 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk65536.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1466s peak_mem=1.1334MB
+2025-08-20 15:19:03,246 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2220s peak_mem=7.1865MB
+2025-08-20 15:19:04,595 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk2097152.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1201s peak_mem=5.0084MB
+2025-08-20 15:19:08,236 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2282s peak_mem=25.1126MB
+2025-08-20 15:19:09,558 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk8388608.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1124s peak_mem=17.0084MB
+2025-08-20 15:19:09,564 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0031s peak_mem=2.0104MB
+2025-08-20 15:19:09,567 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g1.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0029s peak_mem=1.0084MB
+2025-08-20 15:19:09,571 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0015s peak_mem=2.0102MB
+2025-08-20 15:19:09,573 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g5.sig size=0.0051MB groups=25 ok=0 fail=25 time=0.0012s peak_mem=1.0092MB
+2025-08-20 15:19:09,628 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0013s peak_mem=2.0101MB
+2025-08-20 15:19:09,629 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g25.sig size=0.0047MB groups=25 ok=0 fail=25 time=0.0008s peak_mem=1.0091MB
+2025-08-20 15:19:13,298 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2299s peak_mem=4.9967MB
+2025-08-20 15:19:14,619 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g1.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1127s peak_mem=3.0084MB
+2025-08-20 15:19:18,275 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2255s peak_mem=4.9967MB
+2025-08-20 15:19:19,607 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g2.sig size=114.1257MB groups=7 ok=1 fail=6 time=0.1125s peak_mem=3.0084MB
+2025-08-20 15:19:23,275 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2492s peak_mem=4.9967MB
+2025-08-20 15:19:25,008 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g7.sig size=114.1254MB groups=7 ok=0 fail=7 time=0.1625s peak_mem=3.0082MB
+2025-08-20 15:19:25,019 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0018s peak_mem=2.0101MB
+2025-08-20 15:19:25,021 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_single_signature.sig size=0.0047MB groups=1 ok=1 fail=0 time=0.0011s peak_mem=1.0083MB
+2025-08-20 15:19:29,186 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2958s peak_mem=4.9967MB
+2025-08-20 15:19:30,651 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_single_signature.sig size=114.1254MB groups=1 ok=1 fail=0 time=0.1133s peak_mem=3.0083MB
+2025-08-20 15:19:34,976 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2670s peak_mem=4.9967MB
+2025-08-20 15:19:36,343 [INFO] [HYPER VERIFY] file=tampered_fasta.inline.sig size=114.1260MB groups=7 ok=6 fail=1 time=0.1204s peak_mem=3.0084MB
+2025-08-20 15:19:36,348 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0030s peak_mem=2.0103MB
+2025-08-20 15:19:36,352 [INFO] [HYPER VERIFY] file=tampered_fastq.inline.sig size=0.0070MB groups=25 ok=24 fail=1 time=0.0029s peak_mem=1.0091MB
+2025-08-20 15:19:40,260 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2947s peak_mem=4.9968MB
+2025-08-20 15:19:41,742 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna.hyper.inline.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1271s peak_mem=3.0084MB
+2025-08-20 15:19:55,139 [INFO] [SIMPLE SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=9.9743s peak_mem=380.7795MB
+2025-08-20 15:20:05,546 [INFO] [SIMPLE_VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna.simple.inline.sig size=115.5526MB groups=7 ok=7 fail=0 time=6.9899s peak_mem=134.1016MB
+2025-08-20 15:20:05,573 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0033s peak_mem=2.0102MB
+2025-08-20 15:20:05,577 [INFO] [HYPER VERIFY] file=SRA_mini.fastq.hyper.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0034s peak_mem=1.0085MB
+2025-08-20 15:20:05,581 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0024s peak_mem=0.0377MB
+2025-08-20 15:20:05,586 [INFO] [SIMPLE_VERIFY] file=SRA_mini.fastq.simple.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0035s peak_mem=0.0251MB
+2025-08-20 15:20:21,566 [INFO] [SIMPLE SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=9.2002s peak_mem=380.7795MB
+2025-08-20 15:20:31,961 [INFO] [SIMPLE_VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_produced.inline.sig size=115.5526MB groups=7 ok=7 fail=0 time=6.9648s peak_mem=134.1016MB
+2025-08-20 15:20:31,965 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0025s peak_mem=0.0377MB
+2025-08-20 15:20:31,969 [INFO] [SIMPLE_VERIFY] file=SRA_mini.fastq_produced.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0032s peak_mem=0.0251MB
+2025-08-20 15:20:43,998 [INFO] [SIMPLE SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=8.6155s peak_mem=380.7795MB
+2025-08-20 15:20:55,374 [INFO] [SIMPLE_VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_produced.inline.sig size=115.5526MB groups=7 ok=7 fail=0 time=6.9317s peak_mem=134.1016MB
+2025-08-20 15:20:55,377 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0026s peak_mem=0.0377MB
+2025-08-20 15:20:55,383 [INFO] [SIMPLE_VERIFY] file=SRA_mini.fastq_produced.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0031s peak_mem=0.0251MB
+2025-08-20 15:42:58,920 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0034s peak_mem=2.0137MB
+2025-08-20 15:42:58,924 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_produced.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0028s peak_mem=1.0092MB
+2025-08-20 15:43:02,643 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2423s peak_mem=4.9976MB
+2025-08-20 15:43:03,989 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_produced.inline.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1413s peak_mem=3.0093MB
+2025-08-20 15:43:03,994 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0031s peak_mem=2.0108MB
+2025-08-20 15:43:03,998 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk65536.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0028s peak_mem=1.0086MB
+2025-08-20 15:43:04,003 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0032s peak_mem=2.0107MB
+2025-08-20 15:43:04,007 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk2097152.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0029s peak_mem=1.0084MB
+2025-08-20 15:43:04,012 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0030s peak_mem=2.0105MB
+2025-08-20 15:43:04,015 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk8388608.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0027s peak_mem=1.0082MB
+2025-08-20 15:43:08,047 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2697s peak_mem=2.1957MB
+2025-08-20 15:43:09,310 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk65536.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1415s peak_mem=1.1337MB
+2025-08-20 15:43:12,975 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2311s peak_mem=7.1865MB
+2025-08-20 15:43:14,297 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk2097152.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1181s peak_mem=5.0086MB
+2025-08-20 15:43:17,968 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2359s peak_mem=25.1124MB
+2025-08-20 15:43:19,319 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk8388608.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1180s peak_mem=17.0086MB
+2025-08-20 15:43:19,325 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0031s peak_mem=2.0102MB
+2025-08-20 15:43:19,329 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g1.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0028s peak_mem=1.0080MB
+2025-08-20 15:43:19,332 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0016s peak_mem=2.0102MB
+2025-08-20 15:43:19,334 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g5.sig size=0.0051MB groups=5 ok=5 fail=0 time=0.0010s peak_mem=1.0080MB
+2025-08-20 15:43:19,337 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0013s peak_mem=2.0101MB
+2025-08-20 15:43:19,338 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g25.sig size=0.0047MB groups=1 ok=1 fail=0 time=0.0007s peak_mem=1.0079MB
+2025-08-20 15:43:22,985 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2423s peak_mem=4.9967MB
+2025-08-20 15:43:24,351 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g1.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1269s peak_mem=3.0086MB
+2025-08-20 15:43:27,980 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2481s peak_mem=4.9967MB
+2025-08-20 15:43:29,375 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g2.sig size=114.1257MB groups=4 ok=4 fail=0 time=0.1402s peak_mem=3.0086MB
+2025-08-20 15:43:33,019 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2933s peak_mem=4.9967MB
+2025-08-20 15:43:34,489 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g7.sig size=114.1254MB groups=1 ok=1 fail=0 time=0.1137s peak_mem=3.0085MB
+2025-08-20 15:43:34,493 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0013s peak_mem=2.0101MB
+2025-08-20 15:43:34,494 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_single_signature.sig size=0.0047MB groups=1 ok=1 fail=0 time=0.0006s peak_mem=1.0079MB
+2025-08-20 15:43:38,178 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2423s peak_mem=4.9967MB
+2025-08-20 15:43:39,577 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_single_signature.sig size=114.1254MB groups=1 ok=1 fail=0 time=0.1238s peak_mem=3.0085MB
+2025-08-20 15:43:43,243 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2445s peak_mem=4.9967MB
+2025-08-20 15:43:44,674 [INFO] [HYPER VERIFY] file=tampered_fasta.inline.sig size=114.1260MB groups=7 ok=6 fail=1 time=0.1258s peak_mem=3.0086MB
+2025-08-20 15:43:44,680 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0030s peak_mem=2.0103MB
+2025-08-20 15:43:44,683 [INFO] [HYPER VERIFY] file=tampered_fastq.inline.sig size=0.0070MB groups=25 ok=24 fail=1 time=0.0027s peak_mem=1.0088MB
+2025-08-20 15:45:47,852 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2416s peak_mem=4.9989MB
+2025-08-20 15:45:49,160 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna.hyper.inline.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1420s peak_mem=3.0098MB
+2025-08-20 15:46:01,192 [INFO] [SIMPLE SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=8.5913s peak_mem=380.7803MB
+2025-08-20 15:46:11,990 [INFO] [SIMPLE_VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna.simple.inline.sig size=115.5526MB groups=7 ok=7 fail=0 time=7.3572s peak_mem=134.1023MB
+2025-08-20 15:46:12,016 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0034s peak_mem=2.0109MB
+2025-08-20 15:46:12,019 [INFO] [HYPER VERIFY] file=SRA_mini.fastq.hyper.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0029s peak_mem=1.0086MB
+2025-08-20 15:46:12,024 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0024s peak_mem=0.0382MB
+2025-08-20 15:46:12,027 [INFO] [SIMPLE_VERIFY] file=SRA_mini.fastq.simple.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0031s peak_mem=0.0255MB
+2025-08-20 15:46:31,190 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2397s peak_mem=4.9989MB
+2025-08-20 15:46:32,490 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna.hyper.inline.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1368s peak_mem=3.0098MB
+2025-08-20 15:46:46,108 [INFO] [SIMPLE SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=10.1058s peak_mem=380.7803MB
+2025-08-20 15:46:56,642 [INFO] [SIMPLE_VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna.simple.inline.sig size=115.5526MB groups=7 ok=7 fail=0 time=6.7582s peak_mem=134.1023MB
+2025-08-20 15:46:56,671 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0035s peak_mem=2.0109MB
+2025-08-20 15:46:56,675 [INFO] [HYPER VERIFY] file=SRA_mini.fastq.hyper.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0032s peak_mem=1.0086MB
+2025-08-20 15:46:56,680 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0025s peak_mem=0.0383MB
+2025-08-20 15:46:56,684 [INFO] [SIMPLE_VERIFY] file=SRA_mini.fastq.simple.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0034s peak_mem=0.0255MB
+2025-08-20 15:47:58,085 [INFO] HTTP Request: POST http://testserver/register "HTTP/1.1 200 OK"
+2025-08-20 15:47:58,091 [INFO] HTTP Request: POST http://testserver/register "HTTP/1.1 200 OK"
+2025-08-20 15:47:58,097 [INFO] HTTP Request: POST http://testserver/upload "HTTP/1.1 200 OK"
+2025-08-20 15:47:58,110 [INFO] [SIMPLE_VERIFY] file=SRA_mini2.fastq.inline.sig size=0.0070MB groups=25 ok=0 fail=25 time=0.0080s peak_mem=0.0283MB
+2025-08-20 15:47:58,116 [INFO] HTTP Request: POST http://testserver/verify "HTTP/1.1 200 OK"
+2025-08-20 15:47:58,122 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0033s peak_mem=0.0391MB
+2025-08-20 15:47:58,128 [INFO] HTTP Request: POST http://testserver/upload "HTTP/1.1 200 OK"
+2025-08-20 15:47:58,135 [INFO] [SIMPLE_VERIFY] file=SRA_mini.fastq.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0042s peak_mem=0.0262MB
+2025-08-20 15:47:58,142 [INFO] HTTP Request: GET http://testserver/download?user_id=a69cbc3f-54c0-4dc4-8f8e-767d322e5b42&sequence_file_name=SRA_mini.fastq.sig "HTTP/1.1 200 OK"
+2025-08-20 15:47:58,148 [INFO] [SIMPLE_VERIFY] file=SRA_mini2.fastq.inline.sig size=0.0070MB groups=25 ok=0 fail=25 time=0.0041s peak_mem=0.0266MB
+2025-08-20 15:47:58,151 [INFO] HTTP Request: GET http://testserver/download?user_id=a69cbc3f-54c0-4dc4-8f8e-767d322e5b42&sequence_file_name=SRA_mini2.fastq.inline.sig "HTTP/1.1 422 Unprocessable Entity"
+2025-08-20 15:47:58,156 [INFO] HTTP Request: POST http://testserver/verify "HTTP/1.1 400 Bad Request"
+2025-08-20 15:48:07,240 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0041s peak_mem=2.0110MB
+2025-08-20 15:48:07,245 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_produced.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0036s peak_mem=1.0086MB
+2025-08-20 15:48:17,820 [INFO] HTTP Request: POST http://testserver/register "HTTP/1.1 200 OK"
+2025-08-20 15:48:17,826 [INFO] HTTP Request: POST http://testserver/register "HTTP/1.1 200 OK"
+2025-08-20 15:48:17,832 [INFO] HTTP Request: POST http://testserver/upload "HTTP/1.1 200 OK"
+2025-08-20 15:48:17,842 [INFO] [SIMPLE_VERIFY] file=SRA_mini2.fastq.inline.sig size=0.0070MB groups=25 ok=0 fail=25 time=0.0050s peak_mem=0.0285MB
+2025-08-20 15:48:17,844 [INFO] HTTP Request: POST http://testserver/verify "HTTP/1.1 200 OK"
+2025-08-20 15:48:17,849 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0025s peak_mem=0.0390MB
+2025-08-20 15:48:17,853 [INFO] HTTP Request: POST http://testserver/upload "HTTP/1.1 200 OK"
+2025-08-20 15:48:17,860 [INFO] [SIMPLE_VERIFY] file=SRA_mini.fastq.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0041s peak_mem=0.0262MB
+2025-08-20 15:48:17,867 [INFO] HTTP Request: GET http://testserver/download?user_id=25c264f1-3422-4795-9c28-378da61e0b52&sequence_file_name=SRA_mini.fastq.sig "HTTP/1.1 200 OK"
+2025-08-20 15:48:17,878 [INFO] [SIMPLE_VERIFY] file=SRA_mini2.fastq.inline.sig size=0.0070MB groups=25 ok=0 fail=25 time=0.0082s peak_mem=0.0266MB
+2025-08-20 15:48:17,880 [INFO] HTTP Request: GET http://testserver/download?user_id=25c264f1-3422-4795-9c28-378da61e0b52&sequence_file_name=SRA_mini2.fastq.inline.sig "HTTP/1.1 422 Unprocessable Entity"
+2025-08-20 15:48:17,886 [INFO] HTTP Request: POST http://testserver/verify "HTTP/1.1 400 Bad Request"
+2025-08-20 15:48:26,000 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0033s peak_mem=2.0110MB
+2025-08-20 15:48:26,003 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_produced.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0030s peak_mem=1.0086MB
+2025-08-20 15:48:29,679 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2339s peak_mem=4.9975MB
+2025-08-20 15:48:30,995 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_produced.inline.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1416s peak_mem=3.0090MB
+2025-08-20 15:48:31,000 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0032s peak_mem=2.0107MB
+2025-08-20 15:48:31,004 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk65536.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0029s peak_mem=1.0082MB
+2025-08-20 15:48:31,009 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0031s peak_mem=2.0105MB
+2025-08-20 15:48:31,012 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk2097152.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0028s peak_mem=1.0081MB
+2025-08-20 15:48:31,017 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0030s peak_mem=2.0102MB
+2025-08-20 15:48:31,020 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk8388608.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0027s peak_mem=1.0080MB
+2025-08-20 15:48:34,715 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2754s peak_mem=2.1955MB
+2025-08-20 15:48:36,063 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk65536.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1456s peak_mem=1.1336MB
+2025-08-20 15:48:40,465 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2583s peak_mem=7.1865MB
+2025-08-20 15:48:42,245 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk2097152.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1417s peak_mem=5.0086MB
+2025-08-20 15:48:46,347 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2743s peak_mem=25.1126MB
+2025-08-20 15:48:48,040 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk8388608.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1387s peak_mem=17.0086MB
+2025-08-20 15:48:48,047 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0040s peak_mem=2.0104MB
+2025-08-20 15:48:48,052 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g1.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0037s peak_mem=1.0080MB
+2025-08-20 15:48:48,056 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0020s peak_mem=2.0102MB
+2025-08-20 15:48:48,059 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g5.sig size=0.0051MB groups=5 ok=5 fail=0 time=0.0014s peak_mem=1.0080MB
+2025-08-20 15:48:48,064 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0023s peak_mem=2.0101MB
+2025-08-20 15:48:48,066 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g25.sig size=0.0047MB groups=1 ok=1 fail=0 time=0.0011s peak_mem=1.0079MB
+2025-08-20 15:48:52,800 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2880s peak_mem=4.9967MB
+2025-08-20 15:48:54,210 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g1.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1431s peak_mem=3.0086MB
+2025-08-20 15:48:57,897 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2389s peak_mem=4.9969MB
+2025-08-20 15:48:59,268 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g2.sig size=114.1257MB groups=4 ok=4 fail=0 time=0.1309s peak_mem=3.0086MB
+2025-08-20 15:49:03,667 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2384s peak_mem=4.9968MB
+2025-08-20 15:49:05,438 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g7.sig size=114.1254MB groups=1 ok=1 fail=0 time=0.1681s peak_mem=3.0085MB
+2025-08-20 15:49:05,442 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0017s peak_mem=2.0101MB
+2025-08-20 15:49:05,444 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_single_signature.sig size=0.0047MB groups=1 ok=1 fail=0 time=0.0008s peak_mem=1.0079MB
+2025-08-20 15:49:09,512 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2341s peak_mem=4.9967MB
+2025-08-20 15:49:11,234 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_single_signature.sig size=114.1254MB groups=1 ok=1 fail=0 time=0.1643s peak_mem=3.0085MB
+2025-08-20 15:49:15,323 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2400s peak_mem=4.9967MB
+2025-08-20 15:49:16,910 [INFO] [HYPER VERIFY] file=tampered_fasta.inline.sig size=114.1260MB groups=7 ok=6 fail=1 time=0.1694s peak_mem=3.0086MB
+2025-08-20 15:49:16,917 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0039s peak_mem=2.0104MB
+2025-08-20 15:49:16,921 [INFO] [HYPER VERIFY] file=tampered_fastq.inline.sig size=0.0070MB groups=25 ok=24 fail=1 time=0.0036s peak_mem=1.0088MB
+2025-08-20 15:49:21,714 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2547s peak_mem=4.9968MB
+2025-08-20 15:49:23,154 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna.hyper.inline.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1358s peak_mem=3.0086MB
+2025-08-20 15:49:35,533 [INFO] [SIMPLE SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=8.6845s peak_mem=380.7795MB
+2025-08-20 15:49:45,931 [INFO] [SIMPLE_VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna.simple.inline.sig size=115.5526MB groups=7 ok=7 fail=0 time=6.9149s peak_mem=134.1016MB
+2025-08-20 15:49:45,960 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0034s peak_mem=2.0102MB
+2025-08-20 15:49:45,963 [INFO] [HYPER VERIFY] file=SRA_mini.fastq.hyper.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0028s peak_mem=1.0080MB
+2025-08-20 15:49:45,968 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0023s peak_mem=0.0377MB
+2025-08-20 15:49:45,972 [INFO] [SIMPLE_VERIFY] file=SRA_mini.fastq.simple.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0031s peak_mem=0.0251MB
+2025-08-20 15:50:02,597 [INFO] [SIMPLE SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=8.8497s peak_mem=380.7795MB
+2025-08-20 15:50:13,123 [INFO] [SIMPLE_VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_produced.inline.sig size=115.5526MB groups=7 ok=7 fail=0 time=7.0403s peak_mem=134.1016MB
+2025-08-20 15:50:13,127 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0025s peak_mem=0.0376MB
+2025-08-20 15:50:13,131 [INFO] [SIMPLE_VERIFY] file=SRA_mini.fastq_produced.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0032s peak_mem=0.0251MB
+2025-08-20 15:50:25,278 [INFO] [SIMPLE SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=8.6479s peak_mem=380.7795MB
+2025-08-20 15:50:36,864 [INFO] [SIMPLE_VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_produced.inline.sig size=115.5526MB groups=7 ok=7 fail=0 time=7.0492s peak_mem=134.1016MB
+2025-08-20 15:50:36,867 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0027s peak_mem=0.0377MB
+2025-08-20 15:50:36,873 [INFO] [SIMPLE_VERIFY] file=SRA_mini.fastq_produced.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0031s peak_mem=0.0251MB
+2025-08-21 21:03:26,498 [INFO] HTTP Request: POST http://testserver/register "HTTP/1.1 200 OK"
+2025-08-21 21:03:26,504 [INFO] HTTP Request: POST http://testserver/register "HTTP/1.1 200 OK"
+2025-08-21 21:03:26,509 [INFO] HTTP Request: POST http://testserver/upload "HTTP/1.1 200 OK"
+2025-08-21 21:03:26,521 [INFO] [SIMPLE_VERIFY] file=SRA_mini2.fastq.inline.sig size=0.0070MB groups=25 ok=0 fail=25 time=0.0049s peak_mem=0.0284MB
+2025-08-21 21:03:26,524 [INFO] HTTP Request: POST http://testserver/verify "HTTP/1.1 200 OK"
+2025-08-21 21:03:26,528 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0025s peak_mem=0.0391MB
+2025-08-21 21:03:26,533 [INFO] HTTP Request: POST http://testserver/upload "HTTP/1.1 200 OK"
+2025-08-21 21:03:26,538 [INFO] [SIMPLE_VERIFY] file=SRA_mini.fastq.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0031s peak_mem=0.0262MB
+2025-08-21 21:03:26,545 [INFO] HTTP Request: GET http://testserver/download?user_id=91efacb8-f75d-48a3-a451-df96485dba47&sequence_file_name=SRA_mini.fastq.sig "HTTP/1.1 200 OK"
+2025-08-21 21:03:26,551 [INFO] [SIMPLE_VERIFY] file=SRA_mini2.fastq.inline.sig size=0.0070MB groups=25 ok=0 fail=25 time=0.0041s peak_mem=0.0266MB
+2025-08-21 21:03:26,553 [INFO] HTTP Request: GET http://testserver/download?user_id=91efacb8-f75d-48a3-a451-df96485dba47&sequence_file_name=SRA_mini2.fastq.inline.sig "HTTP/1.1 422 Unprocessable Entity"
+2025-08-21 21:03:26,558 [INFO] HTTP Request: POST http://testserver/verify "HTTP/1.1 400 Bad Request"
+2025-08-21 21:03:34,275 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0035s peak_mem=2.0110MB
+2025-08-21 21:03:34,279 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_produced.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0028s peak_mem=1.0086MB
+2025-08-21 21:03:38,027 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.3626s peak_mem=4.9975MB
+2025-08-21 21:03:39,679 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_produced.inline.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1340s peak_mem=3.0090MB
+2025-08-21 21:03:39,685 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0040s peak_mem=2.0107MB
+2025-08-21 21:03:39,689 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk65536.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0028s peak_mem=1.0082MB
+2025-08-21 21:03:39,694 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0034s peak_mem=2.0105MB
+2025-08-21 21:03:39,697 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk2097152.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0028s peak_mem=1.0081MB
+2025-08-21 21:03:39,702 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0031s peak_mem=2.0102MB
+2025-08-21 21:03:39,706 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk8388608.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0027s peak_mem=1.0080MB
+2025-08-21 21:03:43,943 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.5870s peak_mem=2.1955MB
+2025-08-21 21:03:45,410 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk65536.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1716s peak_mem=1.1336MB
+2025-08-21 21:03:49,538 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.4969s peak_mem=7.1865MB
+2025-08-21 21:03:51,092 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk2097152.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1209s peak_mem=5.0086MB
+2025-08-21 21:03:54,771 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.3088s peak_mem=25.1126MB
+2025-08-21 21:03:56,265 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk8388608.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1253s peak_mem=17.0086MB
+2025-08-21 21:03:56,270 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0032s peak_mem=2.0104MB
+2025-08-21 21:03:56,274 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g1.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0028s peak_mem=1.0080MB
+2025-08-21 21:03:56,277 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0017s peak_mem=2.0102MB
+2025-08-21 21:03:56,279 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g5.sig size=0.0051MB groups=5 ok=5 fail=0 time=0.0010s peak_mem=1.0080MB
+2025-08-21 21:03:56,282 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0014s peak_mem=2.0101MB
+2025-08-21 21:03:56,283 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g25.sig size=0.0047MB groups=1 ok=1 fail=0 time=0.0007s peak_mem=1.0079MB
+2025-08-21 21:04:00,027 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.3320s peak_mem=4.9967MB
+2025-08-21 21:04:01,853 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g1.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1242s peak_mem=3.0086MB
+2025-08-21 21:04:05,602 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2646s peak_mem=4.9967MB
+2025-08-21 21:04:07,080 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g2.sig size=114.1257MB groups=4 ok=4 fail=0 time=0.1246s peak_mem=3.0086MB
+2025-08-21 21:04:10,769 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2705s peak_mem=4.9968MB
+2025-08-21 21:04:12,285 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g7.sig size=114.1254MB groups=1 ok=1 fail=0 time=0.1283s peak_mem=3.0085MB
+2025-08-21 21:04:12,289 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0015s peak_mem=2.0101MB
+2025-08-21 21:04:12,290 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_single_signature.sig size=0.0047MB groups=1 ok=1 fail=0 time=0.0007s peak_mem=1.0079MB
+2025-08-21 21:04:15,975 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2738s peak_mem=4.9967MB
+2025-08-21 21:04:17,451 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_single_signature.sig size=114.1254MB groups=1 ok=1 fail=0 time=0.1272s peak_mem=3.0085MB
+2025-08-21 21:04:21,099 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2655s peak_mem=4.9967MB
+2025-08-21 21:04:22,618 [INFO] [HYPER VERIFY] file=tampered_fasta.inline.sig size=114.1260MB groups=7 ok=6 fail=1 time=0.1304s peak_mem=3.0086MB
+2025-08-21 21:04:22,624 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0032s peak_mem=2.0104MB
+2025-08-21 21:04:22,628 [INFO] [HYPER VERIFY] file=tampered_fastq.inline.sig size=0.0070MB groups=25 ok=24 fail=1 time=0.0029s peak_mem=1.0088MB
+2025-08-21 21:04:26,691 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2523s peak_mem=4.9968MB
+2025-08-21 21:04:28,181 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna.hyper.inline.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1325s peak_mem=3.0086MB
+2025-08-21 21:04:41,192 [INFO] [SIMPLE SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=9.5821s peak_mem=380.7795MB
+2025-08-21 21:04:53,027 [INFO] [SIMPLE_VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna.simple.inline.sig size=115.5526MB groups=7 ok=7 fail=0 time=8.3848s peak_mem=134.1016MB
+2025-08-21 21:04:53,059 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0033s peak_mem=2.0102MB
+2025-08-21 21:04:53,063 [INFO] [HYPER VERIFY] file=SRA_mini.fastq.hyper.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0029s peak_mem=1.0080MB
+2025-08-21 21:04:53,067 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0024s peak_mem=0.0377MB
+2025-08-21 21:04:53,071 [INFO] [SIMPLE_VERIFY] file=SRA_mini.fastq.simple.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0033s peak_mem=0.0251MB
+2025-08-21 21:05:10,028 [INFO] [SIMPLE SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=9.8027s peak_mem=380.7795MB
+2025-08-21 21:05:21,942 [INFO] [SIMPLE_VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_produced.inline.sig size=115.5526MB groups=7 ok=7 fail=0 time=8.4929s peak_mem=134.1016MB
+2025-08-21 21:05:21,947 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0026s peak_mem=0.0377MB
+2025-08-21 21:05:21,951 [INFO] [SIMPLE_VERIFY] file=SRA_mini.fastq_produced.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0032s peak_mem=0.0251MB
+2025-08-21 21:05:34,952 [INFO] [SIMPLE SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=9.6028s peak_mem=380.7795MB
+2025-08-21 21:05:48,129 [INFO] [SIMPLE_VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_produced.inline.sig size=115.5526MB groups=7 ok=7 fail=0 time=8.5470s peak_mem=134.1016MB
+2025-08-21 21:05:48,132 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0025s peak_mem=0.0377MB
+2025-08-21 21:05:48,138 [INFO] [SIMPLE_VERIFY] file=SRA_mini.fastq_produced.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0032s peak_mem=0.0251MB
+2025-08-21 21:14:41,664 [INFO] HTTP Request: POST http://testserver/register "HTTP/1.1 200 OK"
+2025-08-21 21:14:41,669 [INFO] HTTP Request: POST http://testserver/register "HTTP/1.1 200 OK"
+2025-08-21 21:14:41,674 [INFO] HTTP Request: POST http://testserver/upload "HTTP/1.1 200 OK"
+2025-08-21 21:14:41,683 [INFO] [SIMPLE_VERIFY] file=SRA_mini2.fastq.inline.sig size=0.0070MB groups=25 ok=0 fail=25 time=0.0050s peak_mem=0.0284MB
+2025-08-21 21:14:41,686 [INFO] HTTP Request: POST http://testserver/verify "HTTP/1.1 200 OK"
+2025-08-21 21:14:41,692 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0033s peak_mem=0.0391MB
+2025-08-21 21:14:41,700 [INFO] HTTP Request: POST http://testserver/upload "HTTP/1.1 200 OK"
+2025-08-21 21:14:41,706 [INFO] [SIMPLE_VERIFY] file=SRA_mini.fastq.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0034s peak_mem=0.0262MB
+2025-08-21 21:14:41,715 [INFO] HTTP Request: GET http://testserver/download?user_id=fd3a354e-331e-4b70-a88a-6162b4bcd8cd&sequence_file_name=SRA_mini.fastq.sig "HTTP/1.1 200 OK"
+2025-08-21 21:14:41,722 [INFO] [SIMPLE_VERIFY] file=SRA_mini2.fastq.inline.sig size=0.0070MB groups=25 ok=0 fail=25 time=0.0047s peak_mem=0.0266MB
+2025-08-21 21:14:41,724 [INFO] HTTP Request: GET http://testserver/download?user_id=fd3a354e-331e-4b70-a88a-6162b4bcd8cd&sequence_file_name=SRA_mini2.fastq.inline.sig "HTTP/1.1 422 Unprocessable Entity"
+2025-08-21 21:14:41,729 [INFO] HTTP Request: POST http://testserver/verify "HTTP/1.1 400 Bad Request"
+2025-08-21 21:26:04,402 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0028s peak_mem=0.0405MB
+2025-08-21 21:26:11,264 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0028s peak_mem=0.0403MB
+2025-08-21 21:26:54,265 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0032s peak_mem=0.0403MB
+2025-08-21 21:27:02,070 [INFO] HTTP Request: POST http://testserver/register "HTTP/1.1 200 OK"
+2025-08-21 21:27:02,075 [INFO] HTTP Request: POST http://testserver/register "HTTP/1.1 200 OK"
+2025-08-21 21:27:02,080 [INFO] HTTP Request: POST http://testserver/upload "HTTP/1.1 200 OK"
+2025-08-21 21:27:02,088 [INFO] [SIMPLE_VERIFY] file=SRA_mini2.fastq.inline.sig size=0.0070MB groups=25 ok=0 fail=25 time=0.0040s peak_mem=0.0284MB
+2025-08-21 21:27:02,090 [INFO] HTTP Request: POST http://testserver/verify "HTTP/1.1 200 OK"
+2025-08-21 21:27:02,095 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0025s peak_mem=0.0390MB
+2025-08-21 21:27:02,099 [INFO] HTTP Request: POST http://testserver/upload "HTTP/1.1 200 OK"
+2025-08-21 21:27:02,104 [INFO] [SIMPLE_VERIFY] file=SRA_mini.fastq.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0032s peak_mem=0.0262MB
+2025-08-21 21:27:02,110 [INFO] HTTP Request: GET http://testserver/download?user_id=082aa1fb-2d48-4059-9aa0-d173dc20076a&sequence_file_name=SRA_mini.fastq.sig "HTTP/1.1 200 OK"
+2025-08-21 21:27:02,116 [INFO] [SIMPLE_VERIFY] file=SRA_mini2.fastq.inline.sig size=0.0070MB groups=25 ok=0 fail=25 time=0.0040s peak_mem=0.0266MB
+2025-08-21 21:27:02,117 [INFO] HTTP Request: GET http://testserver/download?user_id=082aa1fb-2d48-4059-9aa0-d173dc20076a&sequence_file_name=SRA_mini2.fastq.inline.sig "HTTP/1.1 422 Unprocessable Entity"
+2025-08-21 21:27:02,122 [INFO] HTTP Request: POST http://testserver/verify "HTTP/1.1 400 Bad Request"
+2025-08-21 21:27:09,511 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0034s peak_mem=2.0110MB
+2025-08-21 21:27:09,514 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_produced.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0028s peak_mem=1.0086MB
+2025-08-21 21:27:13,218 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2619s peak_mem=4.9975MB
+2025-08-21 21:27:14,637 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_produced.inline.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1282s peak_mem=3.0090MB
+2025-08-21 21:27:14,642 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0032s peak_mem=2.0107MB
+2025-08-21 21:27:14,645 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk65536.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0027s peak_mem=1.0082MB
+2025-08-21 21:27:14,650 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0031s peak_mem=2.0105MB
+2025-08-21 21:27:14,654 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk2097152.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0027s peak_mem=1.0081MB
+2025-08-21 21:27:14,658 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0031s peak_mem=2.0102MB
+2025-08-21 21:27:14,662 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk8388608.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0027s peak_mem=1.0080MB
+2025-08-21 21:27:18,347 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.3010s peak_mem=2.1955MB
+2025-08-21 21:27:19,859 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk65536.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1758s peak_mem=1.1336MB
+2025-08-21 21:27:23,505 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2324s peak_mem=7.1865MB
+2025-08-21 21:27:24,986 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk2097152.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1296s peak_mem=5.0086MB
+2025-08-21 21:27:28,643 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2506s peak_mem=25.1126MB
+2025-08-21 21:27:30,114 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk8388608.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1285s peak_mem=17.0086MB
+2025-08-21 21:27:30,119 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0032s peak_mem=2.0104MB
+2025-08-21 21:27:30,123 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g1.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0027s peak_mem=1.0080MB
+2025-08-21 21:27:30,126 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0017s peak_mem=2.0102MB
+2025-08-21 21:27:30,128 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g5.sig size=0.0051MB groups=5 ok=5 fail=0 time=0.0010s peak_mem=1.0080MB
+2025-08-21 21:27:30,131 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0013s peak_mem=2.0101MB
+2025-08-21 21:27:30,132 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g25.sig size=0.0047MB groups=1 ok=1 fail=0 time=0.0006s peak_mem=1.0079MB
+2025-08-21 21:27:33,767 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2421s peak_mem=4.9967MB
+2025-08-21 21:27:35,232 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g1.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1280s peak_mem=3.0086MB
+2025-08-21 21:27:38,891 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2527s peak_mem=4.9969MB
+2025-08-21 21:27:40,385 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g2.sig size=114.1257MB groups=4 ok=4 fail=0 time=0.1288s peak_mem=3.0086MB
+2025-08-21 21:27:44,039 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2513s peak_mem=4.9968MB
+2025-08-21 21:27:45,503 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g7.sig size=114.1254MB groups=1 ok=1 fail=0 time=0.1254s peak_mem=3.0085MB
+2025-08-21 21:27:45,506 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0015s peak_mem=2.0101MB
+2025-08-21 21:27:45,508 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_single_signature.sig size=0.0047MB groups=1 ok=1 fail=0 time=0.0007s peak_mem=1.0079MB
+2025-08-21 21:27:49,193 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2521s peak_mem=4.9967MB
+2025-08-21 21:27:50,648 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_single_signature.sig size=114.1254MB groups=1 ok=1 fail=0 time=0.1249s peak_mem=3.0085MB
+2025-08-21 21:27:54,278 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2424s peak_mem=4.9967MB
+2025-08-21 21:27:55,735 [INFO] [HYPER VERIFY] file=tampered_fasta.inline.sig size=114.1260MB groups=7 ok=6 fail=1 time=0.1253s peak_mem=3.0086MB
+2025-08-21 21:27:55,741 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0032s peak_mem=2.0104MB
+2025-08-21 21:27:55,745 [INFO] [HYPER VERIFY] file=tampered_fastq.inline.sig size=0.0070MB groups=25 ok=24 fail=1 time=0.0027s peak_mem=1.0088MB
+2025-08-21 21:27:59,374 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2437s peak_mem=4.9968MB
+2025-08-21 21:28:00,863 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna.hyper.inline.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1260s peak_mem=3.0086MB
+2025-08-21 21:28:14,490 [INFO] HTTP Request: POST http://testserver/register "HTTP/1.1 200 OK"
+2025-08-21 21:28:14,497 [INFO] HTTP Request: POST http://testserver/register "HTTP/1.1 200 OK"
+2025-08-21 21:28:14,503 [INFO] HTTP Request: POST http://testserver/upload "HTTP/1.1 200 OK"
+2025-08-21 21:28:14,512 [INFO] [SIMPLE_VERIFY] file=SRA_mini2.fastq.inline.sig size=0.0070MB groups=25 ok=0 fail=25 time=0.0045s peak_mem=0.0283MB
+2025-08-21 21:28:14,514 [INFO] HTTP Request: POST http://testserver/verify "HTTP/1.1 200 OK"
+2025-08-21 21:28:14,519 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0025s peak_mem=0.0390MB
+2025-08-21 21:28:14,524 [INFO] HTTP Request: POST http://testserver/upload "HTTP/1.1 200 OK"
+2025-08-21 21:28:14,529 [INFO] [SIMPLE_VERIFY] file=SRA_mini.fastq.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0032s peak_mem=0.0262MB
+2025-08-21 21:28:14,534 [INFO] HTTP Request: GET http://testserver/download?user_id=7adbc0c4-da68-40b2-a9ac-8cb3f15ffef1&sequence_file_name=SRA_mini.fastq.sig "HTTP/1.1 200 OK"
+2025-08-21 21:28:14,540 [INFO] [SIMPLE_VERIFY] file=SRA_mini2.fastq.inline.sig size=0.0070MB groups=25 ok=0 fail=25 time=0.0037s peak_mem=0.0266MB
+2025-08-21 21:28:14,541 [INFO] HTTP Request: GET http://testserver/download?user_id=7adbc0c4-da68-40b2-a9ac-8cb3f15ffef1&sequence_file_name=SRA_mini2.fastq.inline.sig "HTTP/1.1 422 Unprocessable Entity"
+2025-08-21 21:28:14,546 [INFO] HTTP Request: POST http://testserver/verify "HTTP/1.1 400 Bad Request"
+2025-08-21 21:28:14,565 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0026s peak_mem=0.0388MB
+2025-08-21 21:28:21,876 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0037s peak_mem=2.0109MB
+2025-08-21 21:28:21,881 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_produced.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0041s peak_mem=1.0085MB
+2025-08-21 21:28:25,507 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2466s peak_mem=4.9974MB
+2025-08-21 21:28:26,922 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_produced.inline.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1319s peak_mem=3.0089MB
+2025-08-21 21:28:26,928 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0033s peak_mem=2.0106MB
+2025-08-21 21:28:26,931 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk65536.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0027s peak_mem=1.0082MB
+2025-08-21 21:28:26,936 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0032s peak_mem=2.0103MB
+2025-08-21 21:28:26,940 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk2097152.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0027s peak_mem=1.0080MB
+2025-08-21 21:28:26,945 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0032s peak_mem=2.0102MB
+2025-08-21 21:28:26,948 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk8388608.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0027s peak_mem=1.0080MB
+2025-08-21 21:28:30,628 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.3008s peak_mem=2.1956MB
+2025-08-21 21:28:32,123 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk65536.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1755s peak_mem=1.1336MB
+2025-08-21 21:28:35,737 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2277s peak_mem=7.1866MB
+2025-08-21 21:28:37,217 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk2097152.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1242s peak_mem=5.0086MB
+2025-08-21 21:28:40,824 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2455s peak_mem=25.1126MB
+2025-08-21 21:28:42,283 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk8388608.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1303s peak_mem=17.0086MB
+2025-08-21 21:28:42,289 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0033s peak_mem=2.0102MB
+2025-08-21 21:28:42,292 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g1.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0027s peak_mem=1.0080MB
+2025-08-21 21:28:42,296 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0021s peak_mem=2.0102MB
+2025-08-21 21:28:42,298 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g5.sig size=0.0051MB groups=5 ok=5 fail=0 time=0.0011s peak_mem=1.0080MB
+2025-08-21 21:28:42,301 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0014s peak_mem=2.0101MB
+2025-08-21 21:28:42,302 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g25.sig size=0.0047MB groups=1 ok=1 fail=0 time=0.0007s peak_mem=1.0079MB
+2025-08-21 21:28:45,891 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2424s peak_mem=4.9968MB
+2025-08-21 21:28:47,336 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g1.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1233s peak_mem=3.0086MB
+2025-08-21 21:28:50,945 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2606s peak_mem=4.9969MB
+2025-08-21 21:28:52,426 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g2.sig size=114.1257MB groups=4 ok=4 fail=0 time=0.1272s peak_mem=3.0086MB
+2025-08-21 21:28:56,010 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2458s peak_mem=4.9967MB
+2025-08-21 21:28:57,476 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g7.sig size=114.1254MB groups=1 ok=1 fail=0 time=0.1238s peak_mem=3.0085MB
+2025-08-21 21:28:57,480 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0014s peak_mem=2.0101MB
+2025-08-21 21:28:57,481 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_single_signature.sig size=0.0047MB groups=1 ok=1 fail=0 time=0.0007s peak_mem=1.0079MB
+2025-08-21 21:29:01,088 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2395s peak_mem=4.9967MB
+2025-08-21 21:29:02,574 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_single_signature.sig size=114.1254MB groups=1 ok=1 fail=0 time=0.1250s peak_mem=3.0085MB
+2025-08-21 21:29:06,344 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2466s peak_mem=4.9968MB
+2025-08-21 21:29:07,812 [INFO] [HYPER VERIFY] file=tampered_fasta.inline.sig size=114.1260MB groups=7 ok=6 fail=1 time=0.1286s peak_mem=3.0086MB
+2025-08-21 21:29:07,819 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0037s peak_mem=2.0105MB
+2025-08-21 21:29:07,822 [INFO] [HYPER VERIFY] file=tampered_fastq.inline.sig size=0.0070MB groups=25 ok=24 fail=1 time=0.0029s peak_mem=1.0088MB
+2025-08-21 21:29:11,487 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2513s peak_mem=4.9970MB
+2025-08-21 21:29:12,963 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna.hyper.inline.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1239s peak_mem=3.0086MB
+2025-08-21 21:29:26,038 [INFO] [SIMPLE SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=9.6860s peak_mem=380.7798MB
+2025-08-21 21:29:37,908 [INFO] [SIMPLE_VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna.simple.inline.sig size=115.5526MB groups=7 ok=7 fail=0 time=8.4953s peak_mem=134.1016MB
+2025-08-21 21:29:37,939 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0035s peak_mem=2.0102MB
+2025-08-21 21:29:37,943 [INFO] [HYPER VERIFY] file=SRA_mini.fastq.hyper.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0028s peak_mem=1.0080MB
+2025-08-21 21:29:37,947 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0024s peak_mem=0.0377MB
+2025-08-21 21:29:37,951 [INFO] [SIMPLE_VERIFY] file=SRA_mini.fastq.simple.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0033s peak_mem=0.0251MB
+2025-08-21 21:29:54,809 [INFO] [SIMPLE SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=9.7969s peak_mem=380.7798MB
+2025-08-21 21:30:07,029 [INFO] [SIMPLE_VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_produced.inline.sig size=115.5526MB groups=7 ok=7 fail=0 time=8.8605s peak_mem=134.1016MB
+2025-08-21 21:30:07,034 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0026s peak_mem=0.0378MB
+2025-08-21 21:30:07,038 [INFO] [SIMPLE_VERIFY] file=SRA_mini.fastq_produced.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0033s peak_mem=0.0251MB
+2025-08-21 21:30:20,254 [INFO] [SIMPLE SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=9.8273s peak_mem=380.7795MB
+2025-08-21 21:30:33,576 [INFO] [SIMPLE_VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_produced.inline.sig size=115.5526MB groups=7 ok=7 fail=0 time=8.6280s peak_mem=134.1016MB
+2025-08-21 21:30:33,580 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0026s peak_mem=0.0376MB
+2025-08-21 21:30:33,585 [INFO] [SIMPLE_VERIFY] file=SRA_mini.fastq_produced.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0032s peak_mem=0.0251MB
+2025-08-21 21:32:42,831 [INFO] HTTP Request: POST http://testserver/register "HTTP/1.1 200 OK"
+2025-08-21 21:32:42,835 [INFO] HTTP Request: POST http://testserver/register "HTTP/1.1 200 OK"
+2025-08-21 21:32:42,840 [INFO] HTTP Request: POST http://testserver/upload "HTTP/1.1 200 OK"
+2025-08-21 21:32:42,849 [INFO] [SIMPLE_VERIFY] file=SRA_mini2.fastq.inline.sig size=0.0070MB groups=25 ok=0 fail=25 time=0.0043s peak_mem=0.0285MB
+2025-08-21 21:32:42,850 [INFO] HTTP Request: POST http://testserver/verify "HTTP/1.1 200 OK"
+2025-08-21 21:32:42,857 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0025s peak_mem=0.0390MB
+2025-08-21 21:32:42,861 [INFO] HTTP Request: POST http://testserver/upload "HTTP/1.1 200 OK"
+2025-08-21 21:32:42,866 [INFO] [SIMPLE_VERIFY] file=SRA_mini.fastq.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0032s peak_mem=0.0262MB
+2025-08-21 21:32:42,871 [INFO] HTTP Request: GET http://testserver/download?user_id=69446fdf-548d-4923-a0b8-84f6382ada95&sequence_file_name=SRA_mini.fastq.sig "HTTP/1.1 200 OK"
+2025-08-21 21:32:42,877 [INFO] [SIMPLE_VERIFY] file=SRA_mini2.fastq.inline.sig size=0.0070MB groups=25 ok=0 fail=25 time=0.0037s peak_mem=0.0266MB
+2025-08-21 21:32:42,878 [INFO] HTTP Request: GET http://testserver/download?user_id=69446fdf-548d-4923-a0b8-84f6382ada95&sequence_file_name=SRA_mini2.fastq.inline.sig "HTTP/1.1 422 Unprocessable Entity"
+2025-08-21 21:32:42,882 [INFO] HTTP Request: POST http://testserver/verify "HTTP/1.1 400 Bad Request"
+2025-08-21 21:32:50,299 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0035s peak_mem=2.0110MB
+2025-08-21 21:32:50,303 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_produced.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0028s peak_mem=1.0086MB
+2025-08-21 21:32:53,995 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2582s peak_mem=4.9975MB
+2025-08-21 21:32:55,368 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_produced.inline.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1335s peak_mem=3.0090MB
+2025-08-21 21:32:55,373 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0032s peak_mem=2.0107MB
+2025-08-21 21:32:55,377 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk65536.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0028s peak_mem=1.0082MB
+2025-08-21 21:32:55,382 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0032s peak_mem=2.0105MB
+2025-08-21 21:32:55,385 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk2097152.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0028s peak_mem=1.0081MB
+2025-08-21 21:32:55,390 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0031s peak_mem=2.0102MB
+2025-08-21 21:32:55,394 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk8388608.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0027s peak_mem=1.0080MB
+2025-08-21 21:32:59,180 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.3093s peak_mem=2.1955MB
+2025-08-21 21:33:00,644 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk65536.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1791s peak_mem=1.1336MB
+2025-08-21 21:33:04,362 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2227s peak_mem=7.1865MB
+2025-08-21 21:33:05,742 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk2097152.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1219s peak_mem=5.0086MB
+2025-08-21 21:33:09,413 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2409s peak_mem=25.1126MB
+2025-08-21 21:33:10,794 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk8388608.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1246s peak_mem=17.0086MB
+2025-08-21 21:33:10,800 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0033s peak_mem=2.0104MB
+2025-08-21 21:33:10,805 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g1.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0036s peak_mem=1.0080MB
+2025-08-21 21:33:10,809 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0018s peak_mem=2.0102MB
+2025-08-21 21:33:10,811 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g5.sig size=0.0051MB groups=5 ok=5 fail=0 time=0.0010s peak_mem=1.0080MB
+2025-08-21 21:33:10,814 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0014s peak_mem=2.0101MB
+2025-08-21 21:33:10,815 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g25.sig size=0.0047MB groups=1 ok=1 fail=0 time=0.0007s peak_mem=1.0079MB
+2025-08-21 21:33:14,465 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2478s peak_mem=4.9967MB
+2025-08-21 21:33:15,827 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g1.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1235s peak_mem=3.0086MB
+2025-08-21 21:33:19,508 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2595s peak_mem=4.9969MB
+2025-08-21 21:33:20,892 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g2.sig size=114.1257MB groups=4 ok=4 fail=0 time=0.1232s peak_mem=3.0086MB
+2025-08-21 21:33:24,593 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2483s peak_mem=4.9968MB
+2025-08-21 21:33:25,947 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g7.sig size=114.1254MB groups=1 ok=1 fail=0 time=0.1210s peak_mem=3.0085MB
+2025-08-21 21:33:25,951 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0014s peak_mem=2.0101MB
+2025-08-21 21:33:25,952 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_single_signature.sig size=0.0047MB groups=1 ok=1 fail=0 time=0.0007s peak_mem=1.0079MB
+2025-08-21 21:33:29,602 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2544s peak_mem=4.9967MB
+2025-08-21 21:33:30,959 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_single_signature.sig size=114.1254MB groups=1 ok=1 fail=0 time=0.1209s peak_mem=3.0085MB
+2025-08-21 21:33:34,637 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2566s peak_mem=4.9967MB
+2025-08-21 21:33:36,014 [INFO] [HYPER VERIFY] file=tampered_fasta.inline.sig size=114.1260MB groups=7 ok=6 fail=1 time=0.1291s peak_mem=3.0086MB
+2025-08-21 21:33:36,021 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0033s peak_mem=2.0104MB
+2025-08-21 21:33:36,024 [INFO] [HYPER VERIFY] file=tampered_fastq.inline.sig size=0.0070MB groups=25 ok=24 fail=1 time=0.0029s peak_mem=1.0088MB
+2025-08-21 21:33:36,065 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0025s peak_mem=0.0381MB
+2025-08-21 21:33:36,095 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0053s peak_mem=0.0379MB
+2025-08-21 21:33:39,808 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2698s peak_mem=4.9968MB
+2025-08-21 21:33:41,212 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna.hyper.inline.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1304s peak_mem=3.0086MB
+2025-08-21 21:33:54,092 [INFO] [SIMPLE SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=9.4005s peak_mem=380.7795MB
+2025-08-21 21:34:06,056 [INFO] [SIMPLE_VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna.simple.inline.sig size=115.5526MB groups=7 ok=7 fail=0 time=8.5395s peak_mem=134.1016MB
+2025-08-21 21:34:06,085 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0037s peak_mem=2.0102MB
+2025-08-21 21:34:06,090 [INFO] [HYPER VERIFY] file=SRA_mini.fastq.hyper.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0042s peak_mem=1.0080MB
+2025-08-21 21:34:06,095 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0024s peak_mem=0.0377MB
+2025-08-21 21:34:06,099 [INFO] [SIMPLE_VERIFY] file=SRA_mini.fastq.simple.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0031s peak_mem=0.0251MB
+2025-08-21 21:34:22,840 [INFO] [SIMPLE SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=9.5757s peak_mem=380.7795MB
+2025-08-21 21:34:34,759 [INFO] [SIMPLE_VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_produced.inline.sig size=115.5526MB groups=7 ok=7 fail=0 time=8.4675s peak_mem=134.1016MB
+2025-08-21 21:34:34,764 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0025s peak_mem=0.0377MB
+2025-08-21 21:34:34,768 [INFO] [SIMPLE_VERIFY] file=SRA_mini.fastq_produced.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0032s peak_mem=0.0251MB
+2025-08-21 21:34:47,964 [INFO] [SIMPLE SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=9.8067s peak_mem=380.7795MB
+2025-08-21 21:35:01,131 [INFO] [SIMPLE_VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_produced.inline.sig size=115.5526MB groups=7 ok=7 fail=0 time=8.5371s peak_mem=134.1016MB
+2025-08-21 21:35:01,134 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0026s peak_mem=0.0377MB
+2025-08-21 21:35:01,141 [INFO] [SIMPLE_VERIFY] file=SRA_mini.fastq_produced.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0032s peak_mem=0.0251MB
+2025-08-22 09:35:25,779 [INFO] HTTP Request: POST http://testserver/register "HTTP/1.1 200 OK"
+2025-08-22 09:35:25,788 [INFO] HTTP Request: POST http://testserver/register "HTTP/1.1 200 OK"
+2025-08-22 09:35:25,794 [INFO] HTTP Request: POST http://testserver/upload "HTTP/1.1 200 OK"
+2025-08-22 09:35:25,803 [INFO] [SIMPLE_VERIFY] file=SRA_mini2.fastq.inline.sig size=0.0070MB groups=25 ok=0 fail=25 time=0.0045s peak_mem=0.0284MB
+2025-08-22 09:35:25,805 [INFO] HTTP Request: POST http://testserver/verify "HTTP/1.1 200 OK"
+2025-08-22 09:35:25,815 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0027s peak_mem=0.0390MB
+2025-08-22 09:35:25,820 [INFO] HTTP Request: POST http://testserver/upload "HTTP/1.1 200 OK"
+2025-08-22 09:35:25,826 [INFO] [SIMPLE_VERIFY] file=SRA_mini.fastq.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0034s peak_mem=0.0262MB
+2025-08-22 09:35:25,831 [INFO] HTTP Request: GET http://testserver/download?user_id=03ac2b30-1347-4760-ba1f-bbca98a68948&sequence_file_name=SRA_mini.fastq.sig "HTTP/1.1 200 OK"
+2025-08-22 09:35:25,837 [INFO] [SIMPLE_VERIFY] file=SRA_mini2.fastq.inline.sig size=0.0070MB groups=25 ok=0 fail=25 time=0.0040s peak_mem=0.0266MB
+2025-08-22 09:35:25,839 [INFO] HTTP Request: GET http://testserver/download?user_id=03ac2b30-1347-4760-ba1f-bbca98a68948&sequence_file_name=SRA_mini2.fastq.inline.sig "HTTP/1.1 422 Unprocessable Entity"
+2025-08-22 09:35:25,844 [INFO] HTTP Request: POST http://testserver/verify "HTTP/1.1 400 Bad Request"
+2025-08-22 09:35:33,377 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0047s peak_mem=2.0110MB
+2025-08-22 09:35:33,381 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_produced.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0028s peak_mem=1.0086MB
+2025-08-22 09:35:37,281 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2496s peak_mem=4.9975MB
+2025-08-22 09:35:38,824 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_produced.inline.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1289s peak_mem=3.0090MB
+2025-08-22 09:35:38,830 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0033s peak_mem=2.0107MB
+2025-08-22 09:35:38,833 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk65536.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0027s peak_mem=1.0082MB
+2025-08-22 09:35:38,838 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0032s peak_mem=2.0105MB
+2025-08-22 09:35:38,842 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk2097152.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0028s peak_mem=1.0081MB
+2025-08-22 09:35:38,847 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0032s peak_mem=2.0102MB
+2025-08-22 09:35:38,851 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk8388608.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0027s peak_mem=1.0080MB
+2025-08-22 09:35:42,684 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.3061s peak_mem=2.1955MB
+2025-08-22 09:35:44,215 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk65536.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1697s peak_mem=1.1336MB
+2025-08-22 09:35:47,987 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2569s peak_mem=7.1865MB
+2025-08-22 09:35:49,630 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk2097152.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1162s peak_mem=5.0086MB
+2025-08-22 09:35:53,431 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2438s peak_mem=25.1126MB
+2025-08-22 09:35:54,963 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk8388608.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1198s peak_mem=17.0086MB
+2025-08-22 09:35:54,968 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0033s peak_mem=2.0104MB
+2025-08-22 09:35:54,972 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g1.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0027s peak_mem=1.0080MB
+2025-08-22 09:35:54,976 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0017s peak_mem=2.0102MB
+2025-08-22 09:35:54,977 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g5.sig size=0.0051MB groups=5 ok=5 fail=0 time=0.0010s peak_mem=1.0080MB
+2025-08-22 09:35:54,981 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0014s peak_mem=2.0101MB
+2025-08-22 09:35:54,982 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g25.sig size=0.0047MB groups=1 ok=1 fail=0 time=0.0007s peak_mem=1.0079MB
+2025-08-22 09:35:58,841 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2496s peak_mem=4.9967MB
+2025-08-22 09:36:00,335 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g1.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1249s peak_mem=3.0086MB
+2025-08-22 09:36:04,239 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2562s peak_mem=4.9969MB
+2025-08-22 09:36:05,731 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g2.sig size=114.1257MB groups=4 ok=4 fail=0 time=0.1278s peak_mem=3.0086MB
+2025-08-22 09:36:09,604 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2802s peak_mem=4.9968MB
+2025-08-22 09:36:11,145 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g7.sig size=114.1254MB groups=1 ok=1 fail=0 time=0.1257s peak_mem=3.0085MB
+2025-08-22 09:36:11,148 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0014s peak_mem=2.0101MB
+2025-08-22 09:36:11,149 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_single_signature.sig size=0.0047MB groups=1 ok=1 fail=0 time=0.0007s peak_mem=1.0079MB
+2025-08-22 09:36:15,029 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2729s peak_mem=4.9967MB
+2025-08-22 09:36:16,525 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_single_signature.sig size=114.1254MB groups=1 ok=1 fail=0 time=0.1269s peak_mem=3.0085MB
+2025-08-22 09:36:20,407 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2639s peak_mem=4.9967MB
+2025-08-22 09:36:21,909 [INFO] [HYPER VERIFY] file=tampered_fasta.inline.sig size=114.1260MB groups=7 ok=6 fail=1 time=0.1286s peak_mem=3.0086MB
+2025-08-22 09:36:21,914 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0032s peak_mem=2.0104MB
+2025-08-22 09:36:21,918 [INFO] [HYPER VERIFY] file=tampered_fastq.inline.sig size=0.0070MB groups=25 ok=24 fail=1 time=0.0027s peak_mem=1.0088MB
+2025-08-22 09:36:25,760 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2609s peak_mem=4.9968MB
+2025-08-22 09:36:27,278 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna.hyper.inline.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1320s peak_mem=3.0086MB
+2025-08-22 09:36:40,630 [INFO] [SIMPLE SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=9.7393s peak_mem=380.7796MB
+2025-08-22 09:36:52,726 [INFO] [SIMPLE_VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna.simple.inline.sig size=115.5526MB groups=7 ok=7 fail=0 time=8.5420s peak_mem=134.1016MB
+2025-08-22 09:36:52,756 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0034s peak_mem=2.0104MB
+2025-08-22 09:36:52,760 [INFO] [HYPER VERIFY] file=SRA_mini.fastq.hyper.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0027s peak_mem=1.0080MB
+2025-08-22 09:36:52,764 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0024s peak_mem=0.0379MB
+2025-08-22 09:36:52,768 [INFO] [SIMPLE_VERIFY] file=SRA_mini.fastq.simple.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0032s peak_mem=0.0251MB
+2025-08-22 09:37:09,709 [INFO] [SIMPLE SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=9.6569s peak_mem=380.7798MB
+2025-08-22 09:37:21,774 [INFO] [SIMPLE_VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_produced.inline.sig size=115.5526MB groups=7 ok=7 fail=0 time=8.5416s peak_mem=134.1016MB
+2025-08-22 09:37:21,779 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0029s peak_mem=0.0379MB
+2025-08-22 09:37:21,783 [INFO] [SIMPLE_VERIFY] file=SRA_mini.fastq_produced.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0032s peak_mem=0.0251MB
+2025-08-22 09:37:35,156 [INFO] [SIMPLE SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=9.7247s peak_mem=380.7796MB
+2025-08-22 09:37:48,459 [INFO] [SIMPLE_VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_produced.inline.sig size=115.5526MB groups=7 ok=7 fail=0 time=8.5121s peak_mem=134.1016MB
+2025-08-22 09:37:48,463 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0026s peak_mem=0.0377MB
+2025-08-22 09:37:48,469 [INFO] [SIMPLE_VERIFY] file=SRA_mini.fastq_produced.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0033s peak_mem=0.0251MB
+2025-08-22 09:39:27,614 [INFO] HTTP Request: POST http://testserver/register "HTTP/1.1 200 OK"
+2025-08-22 09:39:27,620 [INFO] HTTP Request: POST http://testserver/register "HTTP/1.1 200 OK"
+2025-08-22 09:39:27,625 [INFO] HTTP Request: POST http://testserver/upload "HTTP/1.1 200 OK"
+2025-08-22 09:39:27,635 [INFO] [SIMPLE_VERIFY] file=SRA_mini2.fastq.inline.sig size=0.0070MB groups=25 ok=0 fail=25 time=0.0039s peak_mem=0.0285MB
+2025-08-22 09:39:27,638 [INFO] HTTP Request: POST http://testserver/verify "HTTP/1.1 200 OK"
+2025-08-22 09:39:27,643 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0025s peak_mem=0.0390MB
+2025-08-22 09:39:27,647 [INFO] HTTP Request: POST http://testserver/upload "HTTP/1.1 200 OK"
+2025-08-22 09:39:27,652 [INFO] [SIMPLE_VERIFY] file=SRA_mini.fastq.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0033s peak_mem=0.0262MB
+2025-08-22 09:39:27,660 [INFO] HTTP Request: GET http://testserver/download?user_id=57f13271-c614-4da4-ac26-751660847156&sequence_file_name=SRA_mini.fastq.sig "HTTP/1.1 200 OK"
+2025-08-22 09:39:27,666 [INFO] [SIMPLE_VERIFY] file=SRA_mini2.fastq.inline.sig size=0.0070MB groups=25 ok=0 fail=25 time=0.0039s peak_mem=0.0266MB
+2025-08-22 09:39:27,668 [INFO] HTTP Request: GET http://testserver/download?user_id=57f13271-c614-4da4-ac26-751660847156&sequence_file_name=SRA_mini2.fastq.inline.sig "HTTP/1.1 422 Unprocessable Entity"
+2025-08-22 09:39:27,672 [INFO] HTTP Request: POST http://testserver/verify "HTTP/1.1 400 Bad Request"
+2025-08-22 09:39:35,310 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0034s peak_mem=2.0110MB
+2025-08-22 09:39:35,314 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_produced.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0029s peak_mem=1.0086MB
+2025-08-22 09:39:39,157 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2491s peak_mem=4.9975MB
+2025-08-22 09:39:40,704 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_produced.inline.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1280s peak_mem=3.0090MB
+2025-08-22 09:39:40,710 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0032s peak_mem=2.0107MB
+2025-08-22 09:39:40,713 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk65536.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0027s peak_mem=1.0082MB
+2025-08-22 09:39:40,718 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0032s peak_mem=2.0105MB
+2025-08-22 09:39:40,721 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk2097152.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0027s peak_mem=1.0081MB
+2025-08-22 09:39:40,726 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0031s peak_mem=2.0102MB
+2025-08-22 09:39:40,730 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk8388608.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0029s peak_mem=1.0080MB
+2025-08-22 09:39:44,598 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2893s peak_mem=2.1955MB
+2025-08-22 09:39:46,206 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk65536.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1682s peak_mem=1.1336MB
+2025-08-22 09:39:49,976 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2199s peak_mem=7.1865MB
+2025-08-22 09:39:51,555 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk2097152.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1181s peak_mem=5.0086MB
+2025-08-22 09:39:55,407 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2572s peak_mem=25.1126MB
+2025-08-22 09:39:57,011 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk8388608.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1343s peak_mem=17.0086MB
+2025-08-22 09:39:57,017 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0032s peak_mem=2.0104MB
+2025-08-22 09:39:57,020 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g1.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0027s peak_mem=1.0080MB
+2025-08-22 09:39:57,024 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0017s peak_mem=2.0102MB
+2025-08-22 09:39:57,025 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g5.sig size=0.0051MB groups=5 ok=5 fail=0 time=0.0010s peak_mem=1.0080MB
+2025-08-22 09:39:57,029 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0014s peak_mem=2.0101MB
+2025-08-22 09:39:57,030 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g25.sig size=0.0047MB groups=1 ok=1 fail=0 time=0.0007s peak_mem=1.0079MB
+2025-08-22 09:40:00,867 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2595s peak_mem=4.9967MB
+2025-08-22 09:40:02,489 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g1.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1266s peak_mem=3.0086MB
+2025-08-22 09:40:06,345 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2485s peak_mem=4.9969MB
+2025-08-22 09:40:07,957 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g2.sig size=114.1257MB groups=4 ok=4 fail=0 time=0.1280s peak_mem=3.0086MB
+2025-08-22 09:40:11,812 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2609s peak_mem=4.9968MB
+2025-08-22 09:40:13,427 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g7.sig size=114.1254MB groups=1 ok=1 fail=0 time=0.1267s peak_mem=3.0085MB
+2025-08-22 09:40:13,430 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0014s peak_mem=2.0101MB
+2025-08-22 09:40:13,432 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_single_signature.sig size=0.0047MB groups=1 ok=1 fail=0 time=0.0007s peak_mem=1.0079MB
+2025-08-22 09:40:17,212 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2506s peak_mem=4.9967MB
+2025-08-22 09:40:18,823 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_single_signature.sig size=114.1254MB groups=1 ok=1 fail=0 time=0.1303s peak_mem=3.0085MB
+2025-08-22 09:40:22,629 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2492s peak_mem=4.9967MB
+2025-08-22 09:40:24,243 [INFO] [HYPER VERIFY] file=tampered_fasta.inline.sig size=114.1260MB groups=7 ok=6 fail=1 time=0.1369s peak_mem=3.0086MB
+2025-08-22 09:40:24,249 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0036s peak_mem=2.0104MB
+2025-08-22 09:40:24,253 [INFO] [HYPER VERIFY] file=tampered_fastq.inline.sig size=0.0070MB groups=25 ok=24 fail=1 time=0.0029s peak_mem=1.0088MB
+2025-08-22 09:40:24,291 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0026s peak_mem=0.0381MB
+2025-08-22 09:40:28,051 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2484s peak_mem=4.9968MB
+2025-08-22 09:40:29,675 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna.hyper.inline.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1335s peak_mem=3.0086MB
+2025-08-22 09:40:42,856 [INFO] [SIMPLE SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=9.6459s peak_mem=380.7795MB
+2025-08-22 09:40:54,798 [INFO] [SIMPLE_VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna.simple.inline.sig size=115.5526MB groups=7 ok=7 fail=0 time=8.3815s peak_mem=134.1016MB
+2025-08-22 09:40:54,829 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0033s peak_mem=2.0102MB
+2025-08-22 09:40:54,833 [INFO] [HYPER VERIFY] file=SRA_mini.fastq.hyper.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0029s peak_mem=1.0080MB
+2025-08-22 09:40:54,837 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0023s peak_mem=0.0377MB
+2025-08-22 09:40:54,841 [INFO] [SIMPLE_VERIFY] file=SRA_mini.fastq.simple.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0032s peak_mem=0.0251MB
+2025-08-22 09:41:11,813 [INFO] [SIMPLE SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=9.6920s peak_mem=380.7795MB
+2025-08-22 09:41:23,844 [INFO] [SIMPLE_VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_produced.inline.sig size=115.5526MB groups=7 ok=7 fail=0 time=8.5151s peak_mem=134.1016MB
+2025-08-22 09:41:23,849 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0026s peak_mem=0.0377MB
+2025-08-22 09:41:23,853 [INFO] [SIMPLE_VERIFY] file=SRA_mini.fastq_produced.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0032s peak_mem=0.0251MB
+2025-08-22 09:41:37,011 [INFO] [SIMPLE SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=9.6195s peak_mem=380.7797MB
+2025-08-22 09:41:50,290 [INFO] [SIMPLE_VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_produced.inline.sig size=115.5526MB groups=7 ok=7 fail=0 time=8.5306s peak_mem=134.1016MB
+2025-08-22 09:41:50,294 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0026s peak_mem=0.0376MB
+2025-08-22 09:41:50,300 [INFO] [SIMPLE_VERIFY] file=SRA_mini.fastq_produced.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0032s peak_mem=0.0251MB
+2025-08-22 09:49:17,532 [INFO] HTTP Request: POST http://testserver/register "HTTP/1.1 200 OK"
+2025-08-22 09:49:17,537 [INFO] HTTP Request: POST http://testserver/register "HTTP/1.1 200 OK"
+2025-08-22 09:49:17,542 [INFO] HTTP Request: POST http://testserver/upload "HTTP/1.1 200 OK"
+2025-08-22 09:49:17,554 [INFO] [SIMPLE_VERIFY] file=SRA_mini2.fastq.inline.sig size=0.0070MB groups=25 ok=0 fail=25 time=0.0069s peak_mem=0.0284MB
+2025-08-22 09:49:17,557 [INFO] HTTP Request: POST http://testserver/verify "HTTP/1.1 200 OK"
+2025-08-22 09:49:17,562 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0026s peak_mem=0.0390MB
+2025-08-22 09:49:17,567 [INFO] HTTP Request: POST http://testserver/upload "HTTP/1.1 200 OK"
+2025-08-22 09:49:17,573 [INFO] [SIMPLE_VERIFY] file=SRA_mini.fastq.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0034s peak_mem=0.0262MB
+2025-08-22 09:49:17,579 [INFO] HTTP Request: GET http://testserver/download?user_id=c5e9835d-f271-40d6-9211-8c0eb522497a&sequence_file_name=SRA_mini.fastq.sig "HTTP/1.1 200 OK"
+2025-08-22 09:49:17,585 [INFO] [SIMPLE_VERIFY] file=SRA_mini2.fastq.inline.sig size=0.0070MB groups=25 ok=0 fail=25 time=0.0040s peak_mem=0.0266MB
+2025-08-22 09:49:17,587 [INFO] HTTP Request: GET http://testserver/download?user_id=c5e9835d-f271-40d6-9211-8c0eb522497a&sequence_file_name=SRA_mini2.fastq.inline.sig "HTTP/1.1 422 Unprocessable Entity"
+2025-08-22 09:49:17,592 [INFO] HTTP Request: POST http://testserver/verify "HTTP/1.1 400 Bad Request"
+2025-08-22 09:49:25,104 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0034s peak_mem=2.0110MB
+2025-08-22 09:49:25,108 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_produced.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0027s peak_mem=1.0086MB
+2025-08-22 09:49:28,853 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2443s peak_mem=4.9975MB
+2025-08-22 09:49:30,387 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_produced.inline.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1268s peak_mem=3.0090MB
+2025-08-22 09:49:30,393 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0032s peak_mem=2.0107MB
+2025-08-22 09:49:30,396 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk65536.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0027s peak_mem=1.0082MB
+2025-08-22 09:49:30,401 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0032s peak_mem=2.0105MB
+2025-08-22 09:49:30,405 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk2097152.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0027s peak_mem=1.0081MB
+2025-08-22 09:49:30,409 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0032s peak_mem=2.0102MB
+2025-08-22 09:49:30,413 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_chunk8388608.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0027s peak_mem=1.0080MB
+2025-08-22 09:49:34,210 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.3028s peak_mem=2.1955MB
+2025-08-22 09:49:35,838 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk65536.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1750s peak_mem=1.1336MB
+2025-08-22 09:49:39,590 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2248s peak_mem=7.1865MB
+2025-08-22 09:49:41,207 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk2097152.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1286s peak_mem=5.0086MB
+2025-08-22 09:49:44,946 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2461s peak_mem=25.1126MB
+2025-08-22 09:49:46,566 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_chunk8388608.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1318s peak_mem=17.0086MB
+2025-08-22 09:49:46,572 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0033s peak_mem=2.0104MB
+2025-08-22 09:49:46,575 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g1.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0028s peak_mem=1.0080MB
+2025-08-22 09:49:46,579 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0017s peak_mem=2.0102MB
+2025-08-22 09:49:46,581 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g5.sig size=0.0051MB groups=5 ok=5 fail=0 time=0.0010s peak_mem=1.0080MB
+2025-08-22 09:49:46,584 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0013s peak_mem=2.0101MB
+2025-08-22 09:49:46,585 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_g25.sig size=0.0047MB groups=1 ok=1 fail=0 time=0.0007s peak_mem=1.0079MB
+2025-08-22 09:49:50,350 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2416s peak_mem=4.9967MB
+2025-08-22 09:49:51,950 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g1.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1291s peak_mem=3.0086MB
+2025-08-22 09:49:55,709 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2406s peak_mem=4.9969MB
+2025-08-22 09:49:57,318 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g2.sig size=114.1257MB groups=4 ok=4 fail=0 time=0.1278s peak_mem=3.0086MB
+2025-08-22 09:50:01,088 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2563s peak_mem=4.9968MB
+2025-08-22 09:50:02,753 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_g7.sig size=114.1254MB groups=1 ok=1 fail=0 time=0.1339s peak_mem=3.0085MB
+2025-08-22 09:50:02,757 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0015s peak_mem=2.0101MB
+2025-08-22 09:50:02,758 [INFO] [HYPER VERIFY] file=SRA_mini.fastq_single_signature.sig size=0.0047MB groups=1 ok=1 fail=0 time=0.0007s peak_mem=1.0079MB
+2025-08-22 09:50:06,579 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2585s peak_mem=4.9967MB
+2025-08-22 09:50:08,176 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_single_signature.sig size=114.1254MB groups=1 ok=1 fail=0 time=0.1271s peak_mem=3.0085MB
+2025-08-22 09:50:11,917 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2489s peak_mem=4.9967MB
+2025-08-22 09:50:13,507 [INFO] [HYPER VERIFY] file=tampered_fasta.inline.sig size=114.1260MB groups=7 ok=6 fail=1 time=0.1262s peak_mem=3.0086MB
+2025-08-22 09:50:13,513 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0031s peak_mem=2.0104MB
+2025-08-22 09:50:13,516 [INFO] [HYPER VERIFY] file=tampered_fastq.inline.sig size=0.0070MB groups=25 ok=24 fail=1 time=0.0027s peak_mem=1.0088MB
+2025-08-22 09:50:13,536 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0037s peak_mem=0.0381MB
+2025-08-22 09:50:17,301 [INFO] [HYPER SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=0.2608s peak_mem=4.9968MB
+2025-08-22 09:50:18,906 [INFO] [HYPER VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna.hyper.inline.sig size=114.1260MB groups=7 ok=7 fail=0 time=0.1256s peak_mem=3.0086MB
+2025-08-22 09:50:31,915 [INFO] [SIMPLE SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=9.4588s peak_mem=380.7795MB
+2025-08-22 09:50:43,742 [INFO] [SIMPLE_VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna.simple.inline.sig size=115.5526MB groups=7 ok=7 fail=0 time=8.3108s peak_mem=134.1016MB
+2025-08-22 09:50:43,770 [INFO] [HYPER SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0032s peak_mem=2.0102MB
+2025-08-22 09:50:43,774 [INFO] [HYPER VERIFY] file=SRA_mini.fastq.hyper.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0028s peak_mem=1.0080MB
+2025-08-22 09:50:43,778 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0024s peak_mem=0.0377MB
+2025-08-22 09:50:43,781 [INFO] [SIMPLE_VERIFY] file=SRA_mini.fastq.simple.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0031s peak_mem=0.0251MB
+2025-08-22 09:51:00,400 [INFO] [SIMPLE SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=9.5061s peak_mem=380.7795MB
+2025-08-22 09:51:12,376 [INFO] [SIMPLE_VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_produced.inline.sig size=115.5526MB groups=7 ok=7 fail=0 time=8.3993s peak_mem=134.1016MB
+2025-08-22 09:51:12,380 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0025s peak_mem=0.0377MB
+2025-08-22 09:51:12,384 [INFO] [SIMPLE_VERIFY] file=SRA_mini.fastq_produced.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0031s peak_mem=0.0251MB
+2025-08-22 09:51:25,345 [INFO] [SIMPLE SIGN] file=GCF_000001735.4_TAIR10.1_genomic.fna size=115.5519MB records=7 time=9.4554s peak_mem=380.7797MB
+2025-08-22 09:51:38,441 [INFO] [SIMPLE_VERIFY] file=GCF_000001735.4_TAIR10.1_genomic.fna_produced.inline.sig size=115.5526MB groups=7 ok=7 fail=0 time=8.3900s peak_mem=134.1016MB
+2025-08-22 09:51:38,444 [INFO] [SIMPLE SIGN] file=SRA_mini.fastq size=0.0046MB records=25 time=0.0025s peak_mem=0.0377MB
+2025-08-22 09:51:38,450 [INFO] [SIMPLE_VERIFY] file=SRA_mini.fastq_produced.inline.sig size=0.0070MB groups=25 ok=25 fail=0 time=0.0031s peak_mem=0.0251MB

@@ -50,9 +50,9 @@ Follow these steps to install **DNASign** in a clean Python environment.
      pip install -e .
      ~~~
 
-4. **Import sample data (optional**
+4. **Import sample data (optional, only required for verification)**
 
-To perform the below verification checks, unzip the sample data included with the latest release to the `dnasign/data/sample_data` folder.
+   - Use the sample data included with the latest release to the `dnasign/data/sample_data` folder.
    - Sample command (if `samples.tar.gz` is in the same directory as `dnasign`):
      ~~~bash
      tar -cxvf samples.tar.gz dnasign/data/tar.gz

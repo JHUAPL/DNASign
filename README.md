@@ -181,7 +181,7 @@ Below are two end-to-end checks, one for **ingress** (MITM between *sequencer �
 │   └── utils.py
 ~~~
 # Acknowledgements
-The projects wishes to thank Kristina Zudock, Sterling McTee, Dillon Prendergast, and Joseph Hirsch for their contributions to the intial release of DNASign.
+The projects wishes to thank Kristina Zudock, Sterling McTee, Dillon Prendergast, Joseph Hirsch, and Charles Frick for their contributions to the intial release of DNASign.
 
 # DISCLAIMER
 This project developed by JHU/APL is for demonstration and research purposes. It is not “turn key” and is not safe for deployment without being tailored to production infrastructure. These files are not being delivered as software and are not appropriate for direct use on any production networks. JHU/APL assumes no liability for the direct use of these files and they are provided strictly as a reference implementation.
